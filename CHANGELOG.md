@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.3.0
+
+For Minecraft 26.4.1. Your settings and plans stay when you update.
+
+- **A new main menu** with a great crystal that moves, floating shards and sparkles, all in your menu color
+- **Join MineBounds Exiles:** one button takes you to the server
+- **Your ping** on that button. Point at it for the ping and how many players are online
+- **Mouse Effects:** a soft light follows your mouse, the crystals light up where it shines, and everything moves a little with it
+- **Pick your color in the main menu.** It is the same setting as in the game, so both always match
+- **Every screen before a world matches,** such as Options, the server list, loading and the one after a lost connection. In a world nothing changes
+- **Back to Main Menu:** if you came with the new button and lose the connection, you get back to the main menu
+- **Three switches** in Settings, under Features: Exiled Main Menu, Server Ping and Mouse Effects
+- **In Game is tidier.** What a panel needs is behind its "i"
+- **New: it asks MineBounds for your ping,** once a minute while the main menu is open. Switch off Server Ping if you don't want that
+- **On Lunar Client,** its own main menu covers this one. Click the paintbrush at the top right, then the cog, and turn on Vanilla (Overlay) under Main Menu Style
+
 ## 1.2.2
 
 For Minecraft 26.4.1. Your settings and plans stay when you update.

@@ -1,4 +1,4 @@
-<p align="center"><img src="https://media.forgecdn.net/attachments/2533/335/banner-png.png" width="100%" alt="Exiled, an unofficial mod for MineBounds Exiles"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2534/219/banner-png.png" width="100%" alt="Exiled, an unofficial mod for MineBounds Exiles"></p>
 
 <h3 align="center">Spend less time in open tabs and more time in the mine.</h3>
 
@@ -6,6 +6,7 @@
 <a href="https://github.com/NAREGG/Exiled/releases/latest"><b>Download</b></a> &nbsp;·&nbsp;
 <a href="https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg">CurseForge</a> &nbsp;·&nbsp;
 <a href="#install">Install</a> &nbsp;·&nbsp;
+<a href="#main-menu">Main Menu</a> &nbsp;·&nbsp;
 <a href="#panels">Panels</a> &nbsp;·&nbsp;
 <a href="#planners">Planners</a> &nbsp;·&nbsp;
 <a href="https://github.com/NAREGG/Exiled/issues">Report a Bug</a>
@@ -15,31 +16,45 @@
 
 Press **Right Shift** and your next prestige, pickaxe, armor or boss fight is one click away. Switch on a panel, and it fills itself in while you play.
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2533/325/panels-png.png" width="100%" alt="Panels for rank progress, a contract, mutations, an arrow, the map, crafting and the Stock Market"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2534/209/panels-png.png" width="100%" alt="Panels for rank progress, a contract, mutations, an arrow, the map, crafting and the Stock Market"></p>
 
 ## Install
 
-1. Get **Exiled-1.2.2.zip** from [Releases](https://github.com/NAREGG/Exiled/releases/latest) and open it, or get the jar from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg).
+1. Get **Exiled-1.3.0.zip** from [Releases](https://github.com/NAREGG/Exiled/releases/latest) and open it, or get the jar from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg).
 2. Install [Fabric Loader](https://fabricmc.net/use) and get [Fabric API](https://modrinth.com/mod/fabric-api), both for Minecraft 26.4.1.
 3. Put the Exiled jar and the Fabric API jar into your "mods" folder. Leave out Sodium and shaders, because MineBounds [doesn't support them](https://minebounds.com/rules).
 4. Join MineBounds, press **Right Shift**, open **In Game** and switch on what you want.
 
-Lunar Client uses Right Shift [for its own menu too](https://lunarclient.com/news/getting-started-with-lunar-client), so change one of the two.
+**On Lunar Client:**
+
+- Lunar uses Right Shift [for its own menu too](https://lunarclient.com/news/getting-started-with-lunar-client), so change one of the two.
+- Lunar's own main menu covers the one of Exiled. To see it, click the paintbrush at the top right of Lunar's main menu, then the cog, and turn on **Vanilla (Overlay)** under Main Menu Style. Lunar [shows the steps here](https://support.lunarclient.com/solutions/enabling-vanilla-overlay).
+
+## Main Menu
+
+<p align="center"><img src="https://media.forgecdn.net/attachments/2534/208/main-menu-png.png" width="100%" alt="The main menu of Exiled, with a great crystal and the button Join MineBounds Exiles"></p>
+
+- **Join MineBounds Exiles:** one click, and you are on your way to the server
+- **Your ping** on that button, with bars like the game's. Point at it for the ping and how many players are online
+- **It moves with you.** A soft light follows your mouse, and the crystals light up where it shines
+- **Every screen before a world matches,** such as Options, the server list and the one after a lost connection
+
+You don't want it? Switch it off in Settings, under Features. The ping and the mouse effects have their own switches.
 
 ## Planners
 
 <table>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2533/329/weight-png.png" alt="Weight Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2533/330/prestige-png.png" alt="Prestige Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2534/213/weight-png.png" alt="Weight Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2534/214/prestige-png.png" alt="Prestige Planner"></td>
 </tr>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2533/331/gear-png.png" alt="Gear Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2533/332/fight-png.png" alt="Fight Helper"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2534/215/gear-png.png" alt="Gear Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2534/216/fight-png.png" alt="Fight Helper"></td>
 </tr>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2533/333/pets-png.png" alt="Pet Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2533/334/crafting-png.png" alt="Crafting"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2534/217/pets-png.png" alt="Pet Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2534/218/crafting-png.png" alt="Crafting"></td>
 </tr>
 </table>
 
@@ -73,12 +88,12 @@ Times and XP with a "~" are estimates.
 
 ## And More
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2533/326/map-png.png" width="70%" alt="The full map of the whole world"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2534/210/map-png.png" width="70%" alt="The full map of the whole world"></p>
 
 <table>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2533/327/home-png.png" alt="Home"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2533/328/in-game-png.png" alt="In Game"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2534/211/home-png.png" alt="Home"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2534/212/in-game-png.png" alt="In Game"></td>
 </tr>
 </table>
 
@@ -98,7 +113,8 @@ Times and XP with a "~" are estimates.
 
 - **It never asks for your password or login,** and has no code that reads your login token.
 - **It isn't a hacked client.** It shows information and does nothing in the game for you. A hotkey sends one command when you press it, and nothing is repeated.
-- **It goes online for one thing:** to ask GitHub whether there is a new version, once after you join MineBounds. It sends nothing about you or your game. GitHub sees your IP address, like any website. It never downloads or installs anything, and you can switch it off in Settings.
+- **It goes online for two things.** It asks GitHub whether there is a new version, once after you join MineBounds. And it asks MineBounds for your ping, once a minute while the main menu is open, like the game's own server list does. It sends nothing about you or your game. Both see your IP address, like any website or server. It never downloads or installs anything, and you can switch both off in Settings.
+- **It joins the server only when you press the button,** once, and never again by itself.
 - **It saves only its own settings, plans and maps,** on your computer, in `config/exiled`.
 
 **Download it only from [this page's Releases](https://github.com/NAREGG/Exiled/releases/latest)** or from [Exiled | Unofficial Exiles Companion on CurseForge](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg). A copy from Discord, a video or another site may have been changed.
@@ -106,11 +122,11 @@ Times and XP with a "~" are estimates.
 <details>
 <summary><b>Check that your file is the real one</b></summary>
 
-The SHA-256 of `exiled-1.2.2.jar` is:
+The SHA-256 of `exiled-1.3.0.jar` is:
 
-`74b94d96f63ecf879a0622d9d4561c4c4474e07a2364feecc0f2e72d5ea46f25`
+`07dd2bed24777bac851b6f6b37fab2a5f70fb0d39f251f670b581b8cb1b2dfad`
 
-On Windows, run `certutil -hashfile exiled-1.2.2.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.2.2.jar`. If the result is different, it isn't the original 1.2.2.
+On Windows, run `certutil -hashfile exiled-1.3.0.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.3.0.jar`. If the result is different, it isn't the original 1.3.0.
 
 </details>
 
@@ -119,7 +135,7 @@ MineBounds staff allow Exiled if it follows the server's rules about mods. They 
 ## Good to Know
 
 - Made and tested for Minecraft 26.4.1.
-- The menu opens only in a world, not from the title screen.
+- Exiled's own menu, on Right Shift, opens only in a world.
 - If the server changes how it writes a value, its panel can stay empty until Exiled is updated.
 - Elder Mines are calculated from their rhythm and your computer's clock, so that has to be right. If the server changes the rhythm, the times are wrong until an update.
 - Relic Hunts and the Millennium Mine have no countdown.

@@ -1,4 +1,4 @@
-<p align="center"><img src="https://media.forgecdn.net/attachments/2526/694/banner-png.png" width="100%" alt="Exiled, an unofficial mod for MineBounds Exiles"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2531/424/banner-png.png" width="100%" alt="Exiled, an unofficial mod for MineBounds Exiles"></p>
 
 <h3 align="center">Spend less time in open tabs and more time in the mine.</h3>
 
@@ -15,7 +15,7 @@
 
 Press **Right Shift** and your next prestige, pickaxe, armor or boss fight is one click away. Switch on a panel, and it fills itself in while you play.
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2526/685/panels-png.png" width="100%" alt="Panels for rank progress, the Gemologist, a boss, your session, the map, the Elder Mines and crafting"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2531/414/panels-png.png" width="100%" alt="Panels for rank progress, a contract, mutations, an arrow, the map, crafting and the Stock Market"></p>
 
 ## Install
 
@@ -30,16 +30,16 @@ Lunar Client uses Right Shift [for its own menu too](https://lunarclient.com/new
 
 <table>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2526/688/weight-png.png" alt="Weight Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2526/689/prestige-png.png" alt="Prestige Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2531/418/weight-png.png" alt="Weight Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2531/419/prestige-png.png" alt="Prestige Planner"></td>
 </tr>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2526/690/gear-png.png" alt="Gear Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2526/691/fight-png.png" alt="Fight Helper"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2531/420/gear-png.png" alt="Gear Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2531/421/fight-png.png" alt="Fight Helper"></td>
 </tr>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2526/692/pets-png.png" alt="Pet Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2526/693/crafting-png.png" alt="Crafting"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2531/422/pets-png.png" alt="Pet Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2531/423/crafting-png.png" alt="Crafting"></td>
 </tr>
 </table>
 
@@ -73,8 +73,8 @@ Times and XP with a "~" are estimates.
 
 <table>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2526/686/home-png.png" alt="Home"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2526/687/in-game-png.png" alt="In Game"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2531/416/home-png.png" alt="Home"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2531/417/in-game-png.png" alt="In Game"></td>
 </tr>
 </table>
 

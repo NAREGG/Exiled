@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.3.2
+
+For Minecraft 26.4.1. Your settings and plans stay when you update.
+
+- **New group PvP** in In Game, for the Deadlands. Everything in it is off at first
+- **Combat Timer:** counts down the 15 seconds after a player hits you, or you hit one. Mobs and falls don't start it
+- **Deadlands:** how many gems a death there costs you, when all mines refill, and how long you are protected after you enter
+- **Way Out:** arrows to the closest obelisk, the closest Travelling Banker and the gate, with the distance. In combat it reminds you that the obelisk doesn't work
+- **Logout Reminder:** press Escape where players can attack you, and a small window first says what logging out there costs. One click opens the game's menu as usual
+- **Rock Timers** is in the group Mining now
+
 ## 1.3.0
 
 For Minecraft 26.4.1. Your settings and plans stay when you update.

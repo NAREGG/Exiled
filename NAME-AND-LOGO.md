@@ -1,9 +1,10 @@
 # Fakes and copies
 
-Exiled is free, and there are only two official places to get it:
+Exiled is free, and the official place to download it is CurseForge:
 
-- [github.com/NAREGG/Exiled](https://github.com/NAREGG/Exiled/releases/latest)
-- the CurseForge project "Exiled | Unofficial Exiles Companion"
+- [Exiled | Unofficial Exiles Companion](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg)
+
+Its page on GitHub is [github.com/NAREGG/Exiled](https://github.com/NAREGG/Exiled).
 
 Copyright © 2026 NAREGG. The [license](LICENSE) has the rules for every version. Please don't sell Exiled, upload it anywhere else, publish a changed version, or use its name or logo. Videos, streams, screenshots and links are welcome.
 

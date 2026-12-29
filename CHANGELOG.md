@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.3.3
+
+For Minecraft 26.4.1. Your settings and plans stay when you update.
+
+- **All 405 collectibles** on the full map and the Mini Map. One you claimed turns gray with a check, once you walked past it and it said "Claimed". Point at one for its name, coordinates and height, and click it to pin it. One click on the puzzle piece hides them all
+- **Every icon on the full map explains itself:** point at a button to see what it stands for and how many there are, while its icons light up on the map
+- **Switch between both main menus** with the crystal at the top right, on Exiled's menu and on the normal one
+- **A new version shows up in the main menu,** in your menu color. Click it to get to CurseForge
+- **The colors in the main menu** open and close more smoothly, and a click anywhere else closes them
+- **Echo Arrow** turns to the awake island as soon as you are in the hallway
+- **Features** has only the switches for the main menu now. All tools are always in Tools, with everything you typed
+- **It looks for a new version when the main menu opens,** once per game start, and no longer only after you join. Switch off Update Message if you don't want that
+
 ## 1.3.2
 
 For Minecraft 26.4.1. Your settings and plans stay when you update.

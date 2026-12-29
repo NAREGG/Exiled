@@ -1,10 +1,9 @@
-<p align="center"><img src="https://media.forgecdn.net/attachments/2534/219/banner-png.png" width="100%" alt="Exiled, an unofficial mod for MineBounds Exiles"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2542/229/banner-png.png" width="100%" alt="Exiled, an unofficial mod for MineBounds Exiles"></p>
 
 <h3 align="center">Spend less time in open tabs and more time in the mine.</h3>
 
 <p align="center">
-<a href="https://github.com/NAREGG/Exiled/releases/latest"><b>Download</b></a> &nbsp;·&nbsp;
-<a href="https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg">CurseForge</a> &nbsp;·&nbsp;
+<a href="https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg"><b>Download on CurseForge</b></a> &nbsp;·&nbsp;
 <a href="#install">Install</a> &nbsp;·&nbsp;
 <a href="#main-menu">Main Menu</a> &nbsp;·&nbsp;
 <a href="#panels">Panels</a> &nbsp;·&nbsp;
@@ -16,11 +15,11 @@
 
 Press **Right Shift** and your next prestige, pickaxe, armor or boss fight is one click away. Switch on a panel, and it fills itself in while you play.
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2534/209/panels-png.png" width="100%" alt="Panels for rank progress, a contract, mutations, an arrow, the map, crafting and the Stock Market"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2542/193/panels-png.png" width="100%" alt="Panels for rank progress, a contract, mutations, an arrow, the map, crafting and the Stock Market"></p>
 
 ## Install
 
-1. Get **Exiled-1.3.2.zip** from [Releases](https://github.com/NAREGG/Exiled/releases/latest) and open it, or get the jar from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg).
+1. Download the Exiled jar from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg/files).
 2. Install [Fabric Loader](https://fabricmc.net/use) and get [Fabric API](https://modrinth.com/mod/fabric-api), both for Minecraft 26.4.1.
 3. Put the Exiled jar and the Fabric API jar into your "mods" folder. Leave out Sodium and shaders, because MineBounds [doesn't support them](https://minebounds.com/rules).
 4. Join MineBounds, press **Right Shift**, open **In Game** and switch on what you want.
@@ -32,29 +31,32 @@ Press **Right Shift** and your next prestige, pickaxe, armor or boss fight is on
 
 ## Main Menu
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2534/208/main-menu-png.png" width="100%" alt="The main menu of Exiled, with a great crystal and the button Join MineBounds Exiles"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2542/192/main-menu-png.png" width="100%" alt="The main menu of Exiled, with a great crystal and the button Join MineBounds Exiles"></p>
 
 - **Join MineBounds Exiles:** one click, and you are on your way to the server
 - **Your ping** on that button, with bars like the game's. Point at it for the ping and how many players are online
 - **It moves with you.** A soft light follows your mouse, and the crystals light up where it shines
 - **Every screen before a world matches,** such as Options, the server list and the one after a lost connection
 
-You don't want it? Switch it off in Settings, under Features. The ping and the mouse effects have their own switches.
+- **Your color:** pick one of eight at the top right
+- **New versions** show up at the top right too
+
+You like the normal menu more? Click the crystal at the top right to switch, and again to come back. The ping and the mouse effects have their own switches in Settings, under Features.
 
 ## Planners
 
 <table>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2534/213/weight-png.png" alt="Weight Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2534/214/prestige-png.png" alt="Prestige Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2542/223/weight-png.png" alt="Weight Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2542/224/prestige-png.png" alt="Prestige Planner"></td>
 </tr>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2534/215/gear-png.png" alt="Gear Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2534/216/fight-png.png" alt="Fight Helper"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2542/225/gear-png.png" alt="Gear Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2542/226/fight-png.png" alt="Fight Helper"></td>
 </tr>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2534/217/pets-png.png" alt="Pet Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2534/218/crafting-png.png" alt="Crafting"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2542/227/pets-png.png" alt="Pet Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2542/228/crafting-png.png" alt="Crafting"></td>
 </tr>
 </table>
 
@@ -66,7 +68,7 @@ Everything is off at first, and made only for MineBounds Exiles. **Move and Resi
 
 | Panel | What it shows | What it needs from you |
 |---|---|---|
-| Mini Map | The world around you, places from the wiki, your pins and the collectibles you claimed. **M** opens the full map | |
+| Mini Map | The world around you, places from the wiki, your pins and all collectibles, with a check on those you claimed. **M** opens the full map | |
 | Mining Session | Blocks, time and blocks per hour | |
 | Rank Progress | XP to your next rank while you mine, and about when you get there | `/xpinfo` for the exact XP |
 | Turbo | How full it is, and about how long until it is full or ends | |
@@ -95,20 +97,20 @@ Times and XP with a "~" are estimates.
 
 ## And More
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2534/210/map-png.png" width="70%" alt="The full map of the whole world"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2542/194/map-png.png" width="70%" alt="The full map of the whole world"></p>
 
 <table>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2534/211/home-png.png" alt="Home"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2534/212/in-game-png.png" alt="In Game"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2542/195/home-png.png" alt="Home"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2542/222/in-game-png.png" alt="In Game"></td>
 </tr>
 </table>
 
-- **Full map** of the whole world, with a search, waystones, mines, camps and up to 30 pins with names. Map by MineBounds, [minebounds.com](https://minebounds.com/worldmap)
+- **Full map** of the whole world, with a search, waystones, mines, camps, all 405 collectibles and up to 30 pins with names. Point at an icon button to see what it stands for. Map by MineBounds, [minebounds.com](https://minebounds.com/worldmap)
 - **Guide** with a search and links to the official wiki
 - **Hotkeys:** one press sends one command, or opens one page
 - **Crafting:** all 178 recipes of the wiki, down to the last material and where to get it. What you carry counts by itself
-- **Update Message** in chat when there is a new version
+- **Update Message** in chat and in the main menu when there is a new version
 - **Eight colors** for the whole menu
 
 ## Fair and Private
@@ -120,21 +122,21 @@ Times and XP with a "~" are estimates.
 
 - **It never asks for your password or login,** and has no code that reads your login token.
 - **It isn't a hacked client.** It shows information and does nothing in the game for you. A hotkey sends one command when you press it, and nothing is repeated.
-- **It goes online for two things.** It asks GitHub whether there is a new version, once after you join MineBounds. And it asks MineBounds for your ping, once a minute while the main menu is open, like the game's own server list does. It sends nothing about you or your game. Both see your IP address, like any website or server. It never downloads or installs anything, and you can switch both off in Settings.
+- **It goes online for two things.** It asks GitHub whether there is a new version, once per game start when the main menu opens. And it asks MineBounds for your ping, once a minute while the main menu is open, like the game's own server list does. It sends nothing about you or your game. Both see your IP address, like any website or server. It never downloads or installs anything, and you can switch both off in Settings.
 - **It joins the server only when you press the button,** once, and never again by itself.
 - **It doesn't look for other players.** The Combat Timer notices only your own hits, and whether it was a player. Nothing says who it was, or whether somebody is near.
 - **It saves only its own settings, plans and maps,** on your computer, in `config/exiled`.
 
-**Download it only from [this page's Releases](https://github.com/NAREGG/Exiled/releases/latest)** or from [Exiled | Unofficial Exiles Companion on CurseForge](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg). A copy from Discord, a video or another site may have been changed.
+**Download it only from [Exiled | Unofficial Exiles Companion on CurseForge](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg).** A copy from Discord, a video or another site may have been changed.
 
 <details>
 <summary><b>Check that your file is the real one</b></summary>
 
-The SHA-256 of `exiled-1.3.2.jar` is:
+The SHA-256 of `exiled-1.3.3.jar` is:
 
-`c98944e56cf4c14ad198ad2a421a33d31f2fa5c57dfb00e5a6a36cf465d85fdc`
+`a8d6d329154157dc216a80321d0d45e4fd45c8fb6491c773976b89bd6342df70`
 
-On Windows, run `certutil -hashfile exiled-1.3.2.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.3.2.jar`. If the result is different, it isn't the original 1.3.2.
+On Windows, run `certutil -hashfile exiled-1.3.3.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.3.3.jar`. If the result is different, it isn't the original 1.3.3.
 
 </details>
 

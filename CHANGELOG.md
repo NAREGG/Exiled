@@ -1,5 +1,36 @@
 # Changelog
 
+## 1.2.0
+
+For Minecraft 26.4.1. Your settings and plans stay when you update.
+
+- **The whole world on your map.** Mini Map and full map show it from the start, in the colors of the server's own map. Map by MineBounds, [minebounds.com](https://minebounds.com/worldmap)
+- **Better full map:** letters for the mines A to Z, more colors, and a number where many places are close together
+- **My Pins:** save up to 30 places with a name. They are flags, and the bright one is where Pin Arrow points. The search finds them, and Pin Arrow takes you there, with the same icon as on the map
+- **Claimed Collectibles:** walk past a collectible you already have, and both maps mark it with a puzzle piece
+- **Mutation Quest:** the blocks all your mutated enchants need for their next level. Open the upgrade menu of each once, and it counts on from there. Each pickaxe has its own
+- **Mining Contract:** the blocks of the contract that fills now, and the mines that count
+- **Treasure Map:** the blocks of the map that fills now. If Exiled can't read a map, it shows no numbers instead of wrong ones
+- **Home** shows a full bar, your gems and where to go when you're READY to prestige
+- **No more flashing** on the full map while you move it, and every mine has its name once you zoom in. The place you pinned lights up in your menu color
+- **Rank Progress, Fight Helper, Crafting and Gemologist** show their name at the top, like every other panel
+- **Mini Map and Echo Mine** each have their own page under In Game, with the switch of Pin Arrow or Echo Arrow
+- **Player worlds and private mines** no longer show places of the main world
+- **Update Message** opens CurseForge
+- **Weight Planner** says "15 Left" or "45 Over"
+- **Milestones** is gone as a panel and a page, because the game shows your real progress with `/milestones`. Everything else you saved stays
+- **Rock Timers** is the new name of Timers, because it shows when Gem Rocks and Shard Rocks are back. It now also says where each one is and how far away, and a rock stays listed for three minutes after it's back
+- **Crafting** shows the item you make in your menu color, and each material you have enough of. The panel lists only what the item itself needs, and the page has the rest
+- **Stock Market** lists what pays the most first, and says how many more prices the board has, such as "+ 2 More"
+- **Panels** have a small mark in your menu color beside their title
+- **Outlines** are equally thick on every panel, whatever its size, and your panels stay where you put them when you update
+- **Checklist** has real boxes, with a checkmark for what is done
+- **READY and DONE** look the same everywhere, in your menu color. READY means that something waits for you, such as a full contract, and DONE that nothing is left to do
+- **New icons:** every row in Settings has one, and Pin Arrow, Mining Contract and Treasure Map have their own
+- **Server Map** is gone from the full map, which now shows the whole world itself
+- **Mine Resets is gone,** because it was rarely of use
+- Everything new has its own switch
+
 ## 1.1.3
 
 For Minecraft 26.4.1. Your settings and plans stay when you update.

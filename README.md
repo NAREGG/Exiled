@@ -19,7 +19,7 @@ Press **Right Shift** and your next prestige, pickaxe, armor or boss fight is on
 
 ## Install
 
-1. Get **Exiled-1.1.3.zip** from [Releases](https://github.com/NAREGG/Exiled/releases/latest) and open it, or get the jar from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg).
+1. Get **Exiled-1.2.0.zip** from [Releases](https://github.com/NAREGG/Exiled/releases/latest) and open it, or get the jar from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg).
 2. Install [Fabric Loader](https://fabricmc.net/use) and get [Fabric API](https://modrinth.com/mod/fabric-api), both for Minecraft 26.4.1.
 3. Put the Exiled jar and the Fabric API jar into your "mods" folder. Leave out Sodium and shaders, because MineBounds [doesn't support them](https://minebounds.com/rules).
 4. Join MineBounds, press **Right Shift**, open **In Game** and switch on what you want.
@@ -51,25 +51,29 @@ Everything is off at first, and made only for MineBounds Exiles. **Move and Resi
 
 | Panel | What it shows | What it needs from you |
 |---|---|---|
-| Mini Map | The ground around you, places from the wiki, and your pin. **M** opens the full map | |
+| Mini Map | The world around you, places from the wiki, your pins and the collectibles you claimed. **M** opens the full map | |
 | Mining Session | Blocks, time and blocks per hour | |
 | Rank Progress | XP to your next rank while you mine, and about when you get there | `/xpinfo` for the exact XP |
 | Turbo | How full it is, and about how long until it is full or ends | |
 | Enchant Procs | What goes off most often | Enchant Feed on in `/toggle` |
-| Mine Resets | The countdown of the mines you were in | |
+| Mutation Quest | The blocks all your mutated enchants need for their next level | Open the upgrade menu of each once |
+| Mining Contract | The blocks of the contract that fills now, and the mines that count | Right-click a contract to sign it, and carry it |
+| Treasure Map | The blocks of the map that fills now | Carry a map with you. It starts by itself |
 | Echo Mine | The 16 islands, which one is awake and which one you are on | Be in the mine |
-| Echo Arrow | Points to the Echo Mines. Inside, it points to the awake island and counts down to the next shift | |
-| Pin Arrow | Points to your pin on the full map, with the name of the place | Set a pin |
+| Echo Arrow | Points to the Echo Mines. Inside, it points to the awake island and counts down to the next shift. Its switch is on the page of Echo Mine | |
+| Pin Arrow | Points to your pin on the full map, with the name and icon of the place. Its switch is on the page of Mini Map | Set a pin |
 | Elder Mines | When each of the six opens and closes, the next one on top. Pick the ones you want | |
 | Crafting | What you still need for the item you picked | Pick one of 178 recipes |
-| Gemologist | The crystal he wants, his price and the time left | Walk past his scrolls once |
-| Timers | When a Gem Rock or Shard Rock you passed is back | Walk past one |
-| Stock Market | What sells best compared with its average | Visit a price board |
-| Milestones, Checklist, Fight Helper | What you picked yourself | |
+| Gemologist | The crystal he wants, his price and the time left | Walk up to his scrolls once |
+| Rock Timers | When a Gem Rock or Shard Rock you passed is back, where it is and how far away | Walk past one |
+| Stock Market | What pays the most, and how that compares with its average | Visit a price board |
+| Checklist, Fight Helper | What you picked yourself | |
 
 Times and XP with a "~" are estimates.
 
-## And more
+## And More
+
+<p align="center"><img src="https://media.forgecdn.net/attachments/2531/415/map-png.png" width="70%" alt="The full map of the whole world"></p>
 
 <table>
 <tr>
@@ -78,19 +82,19 @@ Times and XP with a "~" are estimates.
 </tr>
 </table>
 
-- **Full map** with a search, waystones, mines, camps and your own pin
+- **Full map** of the whole world, with a search, waystones, mines, camps and up to 30 pins with names. Map by MineBounds, [minebounds.com](https://minebounds.com/worldmap)
 - **Guide** with a search and links to the official wiki
 - **Hotkeys:** one press sends one command, or opens one page
 - **Crafting:** all 178 recipes of the wiki, down to the last material and where to get it. What you carry counts by itself
 - **Update Message** in chat when there is a new version
 - **Eight colors** for the whole menu
 
-## Fair and private
+## Fair and Private
 
 - **It doesn't play for you.** No macros, autoclickers, automation, X-ray or player tracking.
 - **It doesn't send your data anywhere.** No telemetry, no ads and no accounts. Your settings stay on your computer.
 
-## Is it safe?
+## Is It Safe?
 
 - **It never asks for your password or login,** and has no code that reads your login token.
 - **It isn't a hacked client.** It shows information and does nothing in the game for you. A hotkey sends one command when you press it, and nothing is repeated.
@@ -102,17 +106,17 @@ Times and XP with a "~" are estimates.
 <details>
 <summary><b>Check that your file is the real one</b></summary>
 
-The SHA-256 of `exiled-1.1.3.jar` is:
+The SHA-256 of `exiled-1.2.0.jar` is:
 
-`0445dbf56fc475b2c003c4de6df391b5a7e5f3b4ae4bce8b29b83cb4f8322585`
+`8f40fee87c8bb550decde55306eaac61580adbd10dda39a1b2bab982e5dcc660`
 
-On Windows, run `certutil -hashfile exiled-1.1.3.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.1.3.jar`. If the result is different, it isn't the original 1.1.3.
+On Windows, run `certutil -hashfile exiled-1.2.0.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.2.0.jar`. If the result is different, it isn't the original 1.2.0.
 
 </details>
 
 MineBounds staff allow Exiled if it follows the server's rules about mods. They haven't reviewed it and don't promote it. Use it at your own risk.
 
-## Good to know
+## Good to Know
 
 - Made and tested for Minecraft 26.4.1.
 - The menu opens only in a world, not from the title screen.
@@ -122,9 +126,9 @@ MineBounds staff allow Exiled if it follows the server's rules about mods. They 
 - Java Edition only. Bedrock players can't use Fabric mods.
 - Sodium and shaders are left out, because MineBounds [doesn't support them](https://minebounds.com/rules).
 
-## License and credits
+## License and Credits
 
-Copyright 2026 **NAREGG**. All rights reserved from 1.1.0 on. Exiled is free to download and use, and you may show it in videos and streams. Selling it, uploading it anywhere else, publishing changed versions or using its code, pictures, name or logo needs written permission. See the [license](LICENSE), [fakes and copies](NAME-AND-LOGO.md), [credits](SOURCES.md) and [notice](NOTICE).
+Copyright © 2026 **NAREGG**. This covers every version of Exiled. Exiled is free to download and use, and you may show it in videos and streams. Selling it, uploading it anywhere else, publishing changed versions or using its code, pictures, name or logo needs written permission. The [license](LICENSE) has the details, also for 1.0.5. See also [fakes and copies](NAME-AND-LOGO.md), [credits](SOURCES.md) and [notice](NOTICE).
 
 **If someone asks you to pay for Exiled, it's a scam.** [Report it here](https://github.com/NAREGG/Exiled/issues).
 

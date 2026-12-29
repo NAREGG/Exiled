@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.2
+
+For Minecraft 26.4.1. Your settings and plans stay when you update.
+
+- **Tab reaches every row** of a long list again, also the rows you have to scroll to. In 1.2.1 it stopped at the last row you could see
+- **Checked against the server's news of December 28.** Nothing in Exiled had to change
+
 ## 1.2.1
 
 For Minecraft 26.4.1. Your settings and plans stay when you update.

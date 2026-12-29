@@ -1,4 +1,4 @@
-<p align="center"><img src="https://media.forgecdn.net/attachments/2531/424/banner-png.png" width="100%" alt="Exiled, an unofficial mod for MineBounds Exiles"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2533/335/banner-png.png" width="100%" alt="Exiled, an unofficial mod for MineBounds Exiles"></p>
 
 <h3 align="center">Spend less time in open tabs and more time in the mine.</h3>
 
@@ -15,11 +15,11 @@
 
 Press **Right Shift** and your next prestige, pickaxe, armor or boss fight is one click away. Switch on a panel, and it fills itself in while you play.
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2531/414/panels-png.png" width="100%" alt="Panels for rank progress, a contract, mutations, an arrow, the map, crafting and the Stock Market"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2533/325/panels-png.png" width="100%" alt="Panels for rank progress, a contract, mutations, an arrow, the map, crafting and the Stock Market"></p>
 
 ## Install
 
-1. Get **Exiled-1.2.1.zip** from [Releases](https://github.com/NAREGG/Exiled/releases/latest) and open it, or get the jar from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg).
+1. Get **Exiled-1.2.2.zip** from [Releases](https://github.com/NAREGG/Exiled/releases/latest) and open it, or get the jar from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg).
 2. Install [Fabric Loader](https://fabricmc.net/use) and get [Fabric API](https://modrinth.com/mod/fabric-api), both for Minecraft 26.4.1.
 3. Put the Exiled jar and the Fabric API jar into your "mods" folder. Leave out Sodium and shaders, because MineBounds [doesn't support them](https://minebounds.com/rules).
 4. Join MineBounds, press **Right Shift**, open **In Game** and switch on what you want.
@@ -30,16 +30,16 @@ Lunar Client uses Right Shift [for its own menu too](https://lunarclient.com/new
 
 <table>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2531/418/weight-png.png" alt="Weight Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2531/419/prestige-png.png" alt="Prestige Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2533/329/weight-png.png" alt="Weight Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2533/330/prestige-png.png" alt="Prestige Planner"></td>
 </tr>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2531/420/gear-png.png" alt="Gear Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2531/421/fight-png.png" alt="Fight Helper"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2533/331/gear-png.png" alt="Gear Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2533/332/fight-png.png" alt="Fight Helper"></td>
 </tr>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2531/422/pets-png.png" alt="Pet Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2531/423/crafting-png.png" alt="Crafting"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2533/333/pets-png.png" alt="Pet Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2533/334/crafting-png.png" alt="Crafting"></td>
 </tr>
 </table>
 
@@ -73,12 +73,12 @@ Times and XP with a "~" are estimates.
 
 ## And More
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2531/415/map-png.png" width="70%" alt="The full map of the whole world"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2533/326/map-png.png" width="70%" alt="The full map of the whole world"></p>
 
 <table>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2531/416/home-png.png" alt="Home"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2531/417/in-game-png.png" alt="In Game"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2533/327/home-png.png" alt="Home"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2533/328/in-game-png.png" alt="In Game"></td>
 </tr>
 </table>
 
@@ -106,11 +106,11 @@ Times and XP with a "~" are estimates.
 <details>
 <summary><b>Check that your file is the real one</b></summary>
 
-The SHA-256 of `exiled-1.2.1.jar` is:
+The SHA-256 of `exiled-1.2.2.jar` is:
 
-`d69dd4d37d5e78ef75e806060a597bc0e981dccbe4fbd86af45f76c22f904be5`
+`74b94d96f63ecf879a0622d9d4561c4c4474e07a2364feecc0f2e72d5ea46f25`
 
-On Windows, run `certutil -hashfile exiled-1.2.1.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.2.1.jar`. If the result is different, it isn't the original 1.2.1.
+On Windows, run `certutil -hashfile exiled-1.2.2.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.2.2.jar`. If the result is different, it isn't the original 1.2.2.
 
 </details>
 

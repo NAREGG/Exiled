@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.1
+
+For Minecraft 26.4.1. Your settings and plans stay when you update.
+
+- **Smooth scrolling** in every list. The next row shows partly at the bottom, so you can see that there is more
+- **Every list remembers its place.** Go back, and you are where you were. What you searched for stays too, until you close the menu
+- **M shows the whole world at once,** with you on it. Zoom in with + or the mouse wheel. Private mines, homes and other player worlds start around you, as before
+- **Tools** looks like In Game now, with rows of the same size
+- **Features, Crafting and Checklist** scroll too, with rows that are easier to read
+- **Your version** stands at the bottom right of the menu
+- **World Map** has no switch any more, because the full map always shows the whole world
+
 ## 1.2.0
 
 For Minecraft 26.4.1. Your settings and plans stay when you update.

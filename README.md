@@ -19,7 +19,7 @@ Press **Right Shift** and your next prestige, pickaxe, armor or boss fight is on
 
 ## Install
 
-1. Get **Exiled-1.2.0.zip** from [Releases](https://github.com/NAREGG/Exiled/releases/latest) and open it, or get the jar from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg).
+1. Get **Exiled-1.2.1.zip** from [Releases](https://github.com/NAREGG/Exiled/releases/latest) and open it, or get the jar from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg).
 2. Install [Fabric Loader](https://fabricmc.net/use) and get [Fabric API](https://modrinth.com/mod/fabric-api), both for Minecraft 26.4.1.
 3. Put the Exiled jar and the Fabric API jar into your "mods" folder. Leave out Sodium and shaders, because MineBounds [doesn't support them](https://minebounds.com/rules).
 4. Join MineBounds, press **Right Shift**, open **In Game** and switch on what you want.
@@ -106,11 +106,11 @@ Times and XP with a "~" are estimates.
 <details>
 <summary><b>Check that your file is the real one</b></summary>
 
-The SHA-256 of `exiled-1.2.0.jar` is:
+The SHA-256 of `exiled-1.2.1.jar` is:
 
-`8f40fee87c8bb550decde55306eaac61580adbd10dda39a1b2bab982e5dcc660`
+`d69dd4d37d5e78ef75e806060a597bc0e981dccbe4fbd86af45f76c22f904be5`
 
-On Windows, run `certutil -hashfile exiled-1.2.0.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.2.0.jar`. If the result is different, it isn't the original 1.2.0.
+On Windows, run `certutil -hashfile exiled-1.2.1.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.2.1.jar`. If the result is different, it isn't the original 1.2.1.
 
 </details>
 

@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.3.6
+
+For Minecraft 26.4.1. Your settings and plans stay when you update.
+
+- **Relic Hunt** shows how many relics are left, once you joined the hunt. The panel is narrower too
+- **Auto Hide:** a small eye beside the switch of a panel. Press it, and the panel shows only while you need it, such as Pin Arrow only with a pin on the map. Ten panels have it, and it is off at first
+- **Echo Mine and Echo Arrow** know exactly when you are on an island, right up to its edge. Thanks to the player who reported it
+- **Echo Arrow** says "Go to the Echo Mine" while you are outside, in place of the distance
+- **Move and Resize:** click a panel that lies under another one, and it comes to the front. Only the panel you would click lights up
+
 ## 1.3.5
 
 For Minecraft 26.4.1. Your settings and plans stay when you update. There is no 1.3.4.

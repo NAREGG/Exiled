@@ -15,7 +15,7 @@
 
 Press **Right Shift** and your next prestige, pickaxe, armor or boss fight is one click away. Switch on a panel, and it fills itself in while you play.
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2547/19/panels-png.png" width="100%" alt="Panels for rank progress, a Relic Hunt, mutations, an arrow, the map, crafting and the Stock Market"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2550/426/panels-png.png" width="100%" alt="Panels for rank progress, a Relic Hunt, mutations, an arrow, the map, crafting and the Stock Market"></p>
 
 ## Install
 
@@ -64,7 +64,7 @@ There is also an **Upgrade Planner**, a **Mutation Planner**, **Shimmer Crystals
 
 ## Panels
 
-Everything is off at first, and made only for MineBounds Exiles. **Move and Resize** puts each panel where you like it.
+Everything is off at first, and made only for MineBounds Exiles. **Move and Resize** puts each panel where you like it, and **Auto Hide,** the small eye beside a switch, shows a panel only while you need it.
 
 | Panel | What it shows | What it needs from you |
 |---|---|---|
@@ -77,12 +77,12 @@ Everything is off at first, and made only for MineBounds Exiles. **Move and Resi
 | Mining Contract | The blocks of the contract that fills now, and the mines that count | Right-click a contract to sign it, and carry it |
 | Treasure Map | The blocks of the map that fills now | Carry a map with you. It starts by itself |
 | Echo Mine | The 16 islands, which one is awake and which one you are on | Be in the mine |
-| Echo Arrow | Points to the Echo Mines. Inside, it points to the awake island and counts down to the next shift. Its switch is on the page of Echo Mine | |
+| Echo Arrow | Points to the awake island and counts down to the next shift. Its switch is on the page of Echo Mine | Be in the mine |
 | Pin Arrow | Points to your pin on the full map, with the name and icon of the place. Its switch is on the page of Mini Map | Set a pin |
 | Elder Mines | When each of the six opens and closes, the next one on top. Pick the ones you want | |
 | Crafting | What you still need for the item you picked | Pick one of 178 recipes |
 | Gemologist | The crystal he wants, his price and the time left | Walk up to his scrolls once |
-| Relic Hunt | When the next hunt starts, and during one its mine and the time left | Walk up to Silas once |
+| Relic Hunt | When the next hunt starts, and during one its mine, the relics left and the time left | Walk up to Silas once. For the relics left, join the hunt |
 | Rock Timers | When a Gem Rock or Shard Rock you passed is back, where it is and how far away | Walk past one |
 | Stock Market | What pays the most, and how that compares with its average | Visit a price board |
 | Combat Timer | The 15 seconds after a player hits you in the Deadlands, or you hit one | |
@@ -135,11 +135,11 @@ Times and XP with a "~" are estimates.
 <details>
 <summary><b>Check that your file is the real one</b></summary>
 
-The SHA-256 of `exiled-1.3.5.jar` is:
+The SHA-256 of `exiled-1.3.6.jar` is:
 
-`d2a76b4b1d5444e0aafb806bd549ee5057421c813224e7a539724aa0c3059eb6`
+`fdf252b7d4cd56ef27d035a2f845d06442ecd660eb2c88f391a4591f376a4fd6`
 
-On Windows, run `certutil -hashfile exiled-1.3.5.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.3.5.jar`. If the result is different, it isn't the original 1.3.5.
+On Windows, run `certutil -hashfile exiled-1.3.6.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.3.6.jar`. If the result is different, it isn't the original 1.3.6.
 
 </details>
 
@@ -151,7 +151,7 @@ MineBounds staff allow Exiled if it follows the server's rules about mods. They 
 - Exiled's own menu, on Right Shift, opens only in a world.
 - If the server changes how it writes a value, its panel can stay empty until Exiled is updated.
 - Elder Mines are calculated from their rhythm and your computer's clock, so that has to be right. If the server changes the rhythm, the times are wrong until an update.
-- Relic Hunt needs a visit to Silas first. If a hunt ends early, the panel may notice it only at your next visit to him.
+- Relic Hunt needs a visit to Silas first. If a hunt you didn't join ends early, the panel may notice it only at your next visit to him.
 - The Millennium Mine has no countdown.
 - Java Edition only. Bedrock players can't use Fabric mods.
 - Sodium and shaders are left out, because MineBounds [doesn't support them](https://minebounds.com/rules).

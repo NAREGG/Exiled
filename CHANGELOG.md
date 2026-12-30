@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.3.7
+
+For Minecraft 26.4.1. Your settings and plans stay when you update.
+
+- **XP left is much closer to the real number.** Rank Progress, Home and Prestige Planner now count the XP of your enchants too, such as Black Hole, and know better how much XP each rank needs
+- **Double XP from a Hedgehog** no longer makes the blocks left and "Rank Up In" jump around. They use what your blocks give on average
+- **Store ranks and XP Boosters** together count as they do on the server, so the estimate stays right after a booster runs out
+- **After /xpinfo,** Rank Progress stays close to your exact XP for the whole rank
+- **Echo Mine** has a small arrow that shows where you are among the 16 islands and which way you look
+- **Echo Mine** also no longer says "Unknown" beside its title before the first Shift you see
+- **Logout Reminder** asks when you press Disconnect where players can attack you, and no longer when you press Escape. Its buttons are Quit and Back to Game now
+
 ## 1.3.6
 
 For Minecraft 26.4.1. Your settings and plans stay when you update.

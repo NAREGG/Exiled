@@ -76,7 +76,7 @@ Everything is off at first, and made only for MineBounds Exiles. **Move and Resi
 | Mutation Quest | The blocks all your mutated enchants need for their next level | Open the upgrade menu of each once |
 | Mining Contract | The blocks of the contract that fills now, and the mines that count | Right-click a contract to sign it, and carry it |
 | Treasure Map | The blocks of the map that fills now | Carry a map with you. It starts by itself |
-| Echo Mine | The 16 islands, which one is awake and which one you are on | Be in the mine |
+| Echo Mine | The 16 islands, which one is awake, and an arrow where you are | Be in the mine |
 | Echo Arrow | Points to the awake island and counts down to the next shift. Its switch is on the page of Echo Mine | Be in the mine |
 | Pin Arrow | Points to your pin on the full map, with the name and icon of the place. Its switch is on the page of Mini Map | Set a pin |
 | Elder Mines | When each of the six opens and closes, the next one on top. Pick the ones you want | |
@@ -92,9 +92,9 @@ Everything is off at first, and made only for MineBounds Exiles. **Move and Resi
 
 Times and XP with a "~" are estimates.
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2535/507/pvp-png.png" width="100%" alt="The PvP panels Combat Timer, Deadlands and Way Out, and the Logout Reminder"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2558/379/pvp-png.png" width="100%" alt="The PvP panels Combat Timer, Deadlands and Way Out, and the Logout Reminder"></p>
 
-**Logout Reminder,** in the same group PvP, shows a small window when you press Escape where players can attack you. It says what logging out there costs, and one click opens the game's menu as usual.
+**Logout Reminder,** in the same group PvP, shows a small window when you press Disconnect where players can attack you. It says what logging out there costs, and then you choose Quit or Back to Game.
 
 ## And More
 
@@ -135,11 +135,11 @@ Times and XP with a "~" are estimates.
 <details>
 <summary><b>Check that your file is the real one</b></summary>
 
-The SHA-256 of `exiled-1.3.6.jar` is:
+The SHA-256 of `exiled-1.3.7.jar` is:
 
-`fdf252b7d4cd56ef27d035a2f845d06442ecd660eb2c88f391a4591f376a4fd6`
+`13e180f4d035eaf490b6293d963d7e83d401db51d66f65aaa074fc7828fa1c55`
 
-On Windows, run `certutil -hashfile exiled-1.3.6.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.3.6.jar`. If the result is different, it isn't the original 1.3.6.
+On Windows, run `certutil -hashfile exiled-1.3.7.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.3.7.jar`. If the result is different, it isn't the original 1.3.7.
 
 </details>
 

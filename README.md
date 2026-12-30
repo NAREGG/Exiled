@@ -1,4 +1,4 @@
-<p align="center"><img src="https://media.forgecdn.net/attachments/2542/229/banner-png.png" width="100%" alt="Exiled, an unofficial mod for MineBounds Exiles"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2547/29/banner-png.png" width="100%" alt="Exiled, an unofficial mod for MineBounds Exiles"></p>
 
 <h3 align="center">Spend less time in open tabs and more time in the mine.</h3>
 
@@ -15,7 +15,7 @@
 
 Press **Right Shift** and your next prestige, pickaxe, armor or boss fight is one click away. Switch on a panel, and it fills itself in while you play.
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2542/193/panels-png.png" width="100%" alt="Panels for rank progress, a contract, mutations, an arrow, the map, crafting and the Stock Market"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2547/19/panels-png.png" width="100%" alt="Panels for rank progress, a Relic Hunt, mutations, an arrow, the map, crafting and the Stock Market"></p>
 
 ## Install
 
@@ -31,7 +31,7 @@ Press **Right Shift** and your next prestige, pickaxe, armor or boss fight is on
 
 ## Main Menu
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2542/192/main-menu-png.png" width="100%" alt="The main menu of Exiled, with a great crystal and the button Join MineBounds Exiles"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2547/18/main-menu-png.png" width="100%" alt="The main menu of Exiled, with a great crystal and the button Join MineBounds Exiles"></p>
 
 - **Join MineBounds Exiles:** one click, and you are on your way to the server
 - **Your ping** on that button, with bars like the game's. Point at it for the ping and how many players are online
@@ -47,16 +47,16 @@ You like the normal menu more? Click the crystal at the top right to switch, and
 
 <table>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2542/223/weight-png.png" alt="Weight Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2542/224/prestige-png.png" alt="Prestige Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2547/23/weight-png.png" alt="Weight Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2547/24/prestige-png.png" alt="Prestige Planner"></td>
 </tr>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2542/225/gear-png.png" alt="Gear Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2542/226/fight-png.png" alt="Fight Helper"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2547/25/gear-png.png" alt="Gear Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2547/26/fight-png.png" alt="Fight Helper"></td>
 </tr>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2542/227/pets-png.png" alt="Pet Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2542/228/crafting-png.png" alt="Crafting"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2547/27/pets-png.png" alt="Pet Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2547/28/crafting-png.png" alt="Crafting"></td>
 </tr>
 </table>
 
@@ -82,6 +82,7 @@ Everything is off at first, and made only for MineBounds Exiles. **Move and Resi
 | Elder Mines | When each of the six opens and closes, the next one on top. Pick the ones you want | |
 | Crafting | What you still need for the item you picked | Pick one of 178 recipes |
 | Gemologist | The crystal he wants, his price and the time left | Walk up to his scrolls once |
+| Relic Hunt | When the next hunt starts, and during one its mine and the time left | Walk up to Silas once |
 | Rock Timers | When a Gem Rock or Shard Rock you passed is back, where it is and how far away | Walk past one |
 | Stock Market | What pays the most, and how that compares with its average | Visit a price board |
 | Combat Timer | The 15 seconds after a player hits you in the Deadlands, or you hit one | |
@@ -97,21 +98,23 @@ Times and XP with a "~" are estimates.
 
 ## And More
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2542/194/map-png.png" width="70%" alt="The full map of the whole world"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2547/20/map-png.png" width="70%" alt="The full map of the whole world"></p>
 
 <table>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2542/195/home-png.png" alt="Home"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2542/222/in-game-png.png" alt="In Game"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2547/21/home-png.png" alt="Home"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2547/22/in-game-png.png" alt="In Game"></td>
 </tr>
 </table>
 
 - **Full map** of the whole world, with a search, waystones, mines, camps, all 405 collectibles and up to 30 pins with names. Point at an icon button to see what it stands for. Map by MineBounds, [minebounds.com](https://minebounds.com/worldmap)
+- **Home** shows your prestige, rank, gems, shards and MineBucks, the levels of Melee, Ranged, Magic and Hunting, your inventory, and what your next prestige unlocks
 - **Guide** with a search and links to the official wiki
-- **Hotkeys:** one press sends one command, or opens one page
+- **Hotkeys:** one press of a key or a side mouse button sends one command, or opens one page
 - **Crafting:** all 178 recipes of the wiki, down to the last material and where to get it. What you carry counts by itself
 - **Update Message** in chat and in the main menu when there is a new version
 - **Eight colors** for the whole menu
+- **Menu Key Hints** tell you which key opens Exiled, after an update, in the main menu and in the Escape menu
 
 ## Fair and Private
 
@@ -122,21 +125,21 @@ Times and XP with a "~" are estimates.
 
 - **It never asks for your password or login,** and has no code that reads your login token.
 - **It isn't a hacked client.** It shows information and does nothing in the game for you. A hotkey sends one command when you press it, and nothing is repeated.
-- **It goes online for two things.** It asks GitHub whether there is a new version, once per game start when the main menu opens. And it asks MineBounds for your ping, once a minute while the main menu is open, like the game's own server list does. It sends nothing about you or your game. Both see your IP address, like any website or server. It never downloads or installs anything, and you can switch both off in Settings.
+- **It goes online for two things.** It asks GitHub whether there is a new version, once per game start when the main menu opens. And it asks MineBounds for your ping, every 15 seconds while the main menu is open, like the game's own server list does. It sends nothing about you or your game. Both see your IP address, like any website or server. It never downloads or installs anything, and you can switch both off in Settings.
 - **It joins the server only when you press the button,** once, and never again by itself.
 - **It doesn't look for other players.** The Combat Timer notices only your own hits, and whether it was a player. Nothing says who it was, or whether somebody is near.
-- **It saves only its own settings, plans and maps,** on your computer, in `config/exiled`.
+- **It saves only its own settings, plans, maps and counts,** on your computer, in `config/exiled`.
 
 **Download it only from [Exiled | Unofficial Exiles Companion on CurseForge](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg).** A copy from Discord, a video or another site may have been changed.
 
 <details>
 <summary><b>Check that your file is the real one</b></summary>
 
-The SHA-256 of `exiled-1.3.3.jar` is:
+The SHA-256 of `exiled-1.3.5.jar` is:
 
-`a8d6d329154157dc216a80321d0d45e4fd45c8fb6491c773976b89bd6342df70`
+`d2a76b4b1d5444e0aafb806bd549ee5057421c813224e7a539724aa0c3059eb6`
 
-On Windows, run `certutil -hashfile exiled-1.3.3.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.3.3.jar`. If the result is different, it isn't the original 1.3.3.
+On Windows, run `certutil -hashfile exiled-1.3.5.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.3.5.jar`. If the result is different, it isn't the original 1.3.5.
 
 </details>
 
@@ -148,7 +151,8 @@ MineBounds staff allow Exiled if it follows the server's rules about mods. They 
 - Exiled's own menu, on Right Shift, opens only in a world.
 - If the server changes how it writes a value, its panel can stay empty until Exiled is updated.
 - Elder Mines are calculated from their rhythm and your computer's clock, so that has to be right. If the server changes the rhythm, the times are wrong until an update.
-- Relic Hunts and the Millennium Mine have no countdown.
+- Relic Hunt needs a visit to Silas first. If a hunt ends early, the panel may notice it only at your next visit to him.
+- The Millennium Mine has no countdown.
 - Java Edition only. Bedrock players can't use Fabric mods.
 - Sodium and shaders are left out, because MineBounds [doesn't support them](https://minebounds.com/rules).
 

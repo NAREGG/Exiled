@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.3.5
+
+For Minecraft 26.4.1. Your settings and plans stay when you update. There is no 1.3.4.
+
+- **Relic Hunt:** a new panel in In Game. Walk up to Silas once, and it counts down to the next hunt, which the game never announces. Two minutes before, it tells you to go to Silas. During a hunt it shows the mine, the time left and whether it is Legendary
+- **New Home:** a card with your prestige, rank, XP left, gems, shards and MineBucks. Below it are **Stats**, **Levels**, **Inventory** and **Unlocks**
+- **Your levels:** Melee, Ranged, Magic and Hunting with the XP left, and your Combat Level. Fight Helper and Gear Planner show what you have reached already
+- **Blocks Mined and Time Mined** count on their own now, also while Mining Session is off
+- **Never look for the menu key again:** a small banner tells you which key it is after you install or update, and so do the main menu and the Escape menu. It follows the key you choose, and Menu Key Hints in Features switches it off
+- **Rank Progress** is closer to your exact XP
+- **Hotkeys on side mouse buttons:** they work now, on every mouse that has some. Thanks to the player who reported it
+- **Escape clears a hotkey** while it waits for a key, as in Minecraft's own settings, and then says "Not Bound"
+- **Server Ping** in the main menu refreshes every 15 seconds now, not once a minute
+- **New gems** in Shimmer Crystals and Gemologist, closer to the ones in the game
+- **Open World Map:** a button beside the search of the full map opens the server's own map, as `/worldmap` does
+- **Prestige Planner** counts blocks with the XP you really get, and an XP Booster for as long as it lasts. "Rank Up In" knows when it runs out too
+- **Millennium Mine:** shown at Prestige 2 now, as the server changed it
+- **Claimed collectibles are safer:** a check can't get lost any more when you have nearly all of them
+
 ## 1.3.3
 
 For Minecraft 26.4.1. Your settings and plans stay when you update.

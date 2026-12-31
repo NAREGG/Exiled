@@ -1,4 +1,4 @@
-<p align="center"><img src="https://media.forgecdn.net/attachments/2560/654/banner-png.png" width="100%" alt="Exiled, an unofficial mod for MineBounds Exiles"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2561/776/banner-png.png" width="100%" alt="Exiled, an unofficial mod for MineBounds Exiles"></p>
 
 <h3 align="center">Spend less time in open tabs and more time in the mine.</h3>
 
@@ -51,12 +51,12 @@ You like the normal menu more? Click the crystal at the top right to switch, and
 <td width="50%"><img src="https://media.forgecdn.net/attachments/2547/24/prestige-png.png" alt="Prestige Planner"></td>
 </tr>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2547/25/gear-png.png" alt="Gear Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2547/26/fight-png.png" alt="Fight Helper"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2561/781/gear-png.png" alt="Gear Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2561/780/fight-png.png" alt="Fight Helper"></td>
 </tr>
 <tr>
 <td width="50%"><img src="https://media.forgecdn.net/attachments/2547/27/pets-png.png" alt="Pet Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2547/28/crafting-png.png" alt="Crafting"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2561/782/crafting-png.png" alt="Crafting"></td>
 </tr>
 </table>
 
@@ -81,11 +81,12 @@ Everything is off at first, and made only for MineBounds Exiles. **Move and Resi
 | Echo Arrow | Points to the awake island and counts down to the next shift. Its switch is on the page of Echo Mine | Be in the mine |
 | Pin Arrow | Points to your pin on the full map, with the name and icon of the place. Its switch is on the page of Mini Map | Set a pin |
 | Elder Mines | When each of the six opens and closes, the next one on top. Pick the ones you want | |
-| Crafting | What you still need for the item you picked | Pick one of 178 recipes |
+| Crafting | What you still need for the item you picked | Pick one of 180 recipes |
 | Gemologist | The crystal he wants, his price and the time left | Walk up to his scrolls once |
 | Relic Hunt | When the next hunt starts, and during one its mine, the relics left and the time left | Walk up to Silas once. For the relics left, join the hunt |
 | Rock Timers | When a Gem Rock or Shard Rock you passed is back, where it is and how far away | Walk past one |
 | Stock Market | What pays the most, and how that compares with its average | Visit a price board |
+| Combat Levels | Your levels in Melee, Ranged, Magic and Hunting, a bar for each and the XP left. Pick the ones you want | |
 | Combat Timer | The 15 seconds after a player hits you in the Deadlands, or you hit one | |
 | Deadlands | The gems a death there costs you, when the mines refill, and how long you are protected after you enter | |
 | Way Out | The closest obelisk, the closest Travelling Banker and the gate | Be near the Deadlands |
@@ -93,7 +94,7 @@ Everything is off at first, and made only for MineBounds Exiles. **Move and Resi
 
 Times and XP with a "~" are estimates.
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2558/379/pvp-png.png" width="100%" alt="The PvP panels Combat Timer, Deadlands and Way Out, and the Logout Reminder"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2561/779/pvp-png.png" width="100%" alt="The PvP panels Combat Levels, Combat Timer, Deadlands and Way Out, and the Logout Reminder"></p>
 
 **Logout Reminder,** in the same group PvP, shows a small window when you press Disconnect where players can attack you. It says what logging out there costs, and then you choose Quit or Back to Game.
 
@@ -105,8 +106,8 @@ Times and XP with a "~" are estimates.
 
 <table>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2560/651/home-png.png" alt="Home"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2560/652/in-game-png.png" alt="In Game"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2561/777/home-png.png" alt="Home"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2561/778/in-game-png.png" alt="In Game"></td>
 </tr>
 </table>
 
@@ -115,7 +116,7 @@ Times and XP with a "~" are estimates.
 - **Home** shows your name with its colors, your rank badge and your clan tag, your prestige, rank, gems, shards and MineBucks, the levels of Melee, Ranged, Magic and Hunting, your inventory, and what your next prestige unlocks
 - **Guide** with a search and links to the official wiki
 - **Hotkeys:** one press of a key or a side mouse button sends one command, or opens one page
-- **Crafting:** all 178 recipes of the wiki, down to the last material and where to get it. What you carry counts by itself
+- **Crafting:** all 180 recipes of the wiki, down to the last material and where to get it. What you carry counts by itself
 - **Update Message** in chat, at the top of your screen and in the main menu when there is a new version
 - **Eight colors** for the whole menu
 - **Menu Key Hints** tell you which key opens Exiled, after an update, in the main menu and in the Escape menu
@@ -139,11 +140,11 @@ Times and XP with a "~" are estimates.
 <details>
 <summary><b>Check that your file is the real one</b></summary>
 
-The SHA-256 of `exiled-1.4.1.jar` is:
+The SHA-256 of `exiled-1.4.2.jar` is:
 
-`e90c03e616f04cdefbe83cf56d20dd629f9d50b6c6fab2f7b2ffedb0e787dc09`
+`0609c777440621d03f9849b9262b2ed2c7810505bb96807cd8f8d2d42264af07`
 
-On Windows, run `certutil -hashfile exiled-1.4.1.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.4.1.jar`. If the result is different, it isn't the original 1.4.1.
+On Windows, run `certutil -hashfile exiled-1.4.2.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.4.2.jar`. If the result is different, it isn't the original 1.4.2.
 
 </details>
 

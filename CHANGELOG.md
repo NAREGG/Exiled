@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.4.2
+
+For Minecraft 26.4.1. Your settings and plans stay when you update.
+
+- **Combat Levels:** a new panel for your levels in Melee, Ranged, Magic and Hunting, with a bar and the XP left for each. Pick the ones you want to see. It is under In Game, in the group PvP. Thanks to the player who asked for it
+- **Ready for the server's latest update:** The Animator and the Ascended Animator, all 140 weapons with their new speeds and Special Attacks, and more mobs to level up on, all in Fight Helper. The Animator is on the full map and on Checklist too
+- **Auto Hide** for seven more panels: the small eye lets Mining Session, Rank Progress, Turbo, Enchant Procs and Mutation Quest show only while you mine, Relic Hunt only during a hunt, and Elder Mines only while one of yours is open
+- **New XP per level:** the server asks for more XP in Melee, Ranged and Magic now. Home shows the right numbers again
+- **Upgrade Planner** has the new prices for your private mine
+- **Carnelian Pickaxe** in Weight Planner, Prestige Planner and the Guide
+- **Crafting:** Basilisk Weave and Ritual Flame are new, and healing brews need less
+- **Gear Planner:** the Basilisk weave and the Elder Kiln
+- **Home** shows the server's own icon of your rank beside your prestige
+- **Guide:** corrected times for the Millennium Mine, the daily restart and Rogue Bankers
+
 ## 1.4.1
 
 For Minecraft 26.4.1. Your settings and plans stay when you update.

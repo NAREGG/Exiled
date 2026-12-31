@@ -2,7 +2,7 @@
 
 Exiled is free, and the official place to download it is CurseForge:
 
-- [Exiled by NAREGG](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg)
+- [Exiled | Unofficial Exiles Companion](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg)
 
 Its page on GitHub is [github.com/NAREGG/Exiled](https://github.com/NAREGG/Exiled).
 

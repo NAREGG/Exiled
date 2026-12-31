@@ -135,7 +135,7 @@ Times and XP with a "~" are estimates.
 - **It shows no player outside your own guild.** Guild Members is off at first, and shows only members near you whom your game shows anyway. The Combat Timer notices only your own hits, and whether it was a player. Nothing says who it was, or whether somebody is near.
 - **It saves only its own settings, plans, maps and counts,** on your computer, in `config/exiled`.
 
-**Download it only from [Exiled by NAREGG on CurseForge](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg).** A copy from Discord, a video or another site may have been changed.
+**Download it only from [Exiled | Unofficial Exiles Companion on CurseForge](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg).** A copy from Discord, a video or another site may have been changed.
 
 <details>
 <summary><b>Check that your file is the real one</b></summary>

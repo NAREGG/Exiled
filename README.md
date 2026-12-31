@@ -1,4 +1,4 @@
-<p align="center"><img src="https://media.forgecdn.net/attachments/2547/29/banner-png.png" width="100%" alt="Exiled, an unofficial mod for MineBounds Exiles"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2560/654/banner-png.png" width="100%" alt="Exiled, an unofficial mod for MineBounds Exiles"></p>
 
 <h3 align="center">Spend less time in open tabs and more time in the mine.</h3>
 
@@ -31,7 +31,7 @@ Press **Right Shift** and your next prestige, pickaxe, armor or boss fight is on
 
 ## Main Menu
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2547/18/main-menu-png.png" width="100%" alt="The main menu of Exiled, with a great crystal and the button Join MineBounds Exiles"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2560/650/main-menu-png.png" width="100%" alt="The main menu of Exiled, with a great crystal and the button Join MineBounds Exiles"></p>
 
 - **Join MineBounds Exiles:** one click, and you are on your way to the server
 - **Your ping** on that button, with bars like the game's. Point at it for the ping and how many players are online
@@ -69,6 +69,7 @@ Everything is off at first, and made only for MineBounds Exiles. **Move and Resi
 | Panel | What it shows | What it needs from you |
 |---|---|---|
 | Mini Map | The world around you, places from the wiki, your pins and all collectibles, with a check on those you claimed. **M** opens the full map | |
+| Guild Members | The faces and names of members of your own guild who are near you, on both maps. Nobody else is ever shown. Its switch is on the page of Mini Map | Open `/guild` and click through all pages of Members once |
 | Mining Session | Blocks, time and blocks per hour | |
 | Rank Progress | XP to your next rank while you mine, and about when you get there | `/xpinfo` for the exact XP |
 | Turbo | How full it is, and about how long until it is full or ends | |
@@ -96,38 +97,41 @@ Times and XP with a "~" are estimates.
 
 **Logout Reminder,** in the same group PvP, shows a small window when you press Disconnect where players can attack you. It says what logging out there costs, and then you choose Quit or Back to Game.
 
+<p align="center"><img src="https://media.forgecdn.net/attachments/2560/653/guild-and-chat-png.png" width="100%" alt="Guild Members on the page of Mini Map, the chat buttons, and Home with a name and a clan tag"></p>
+
 ## And More
 
 <p align="center"><img src="https://media.forgecdn.net/attachments/2547/20/map-png.png" width="70%" alt="The full map of the whole world"></p>
 
 <table>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2547/21/home-png.png" alt="Home"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2547/22/in-game-png.png" alt="In Game"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2560/651/home-png.png" alt="Home"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2560/652/in-game-png.png" alt="In Game"></td>
 </tr>
 </table>
 
+- **Chat Buttons** below your open chat: Public or Guild with one click, hide the ads of other players, or hide public chat. One click sends one command
 - **Full map** of the whole world, with a search, waystones, mines, camps, all 405 collectibles and up to 30 pins with names. Point at an icon button to see what it stands for. Map by MineBounds, [minebounds.com](https://minebounds.com/worldmap)
-- **Home** shows your prestige, rank, gems, shards and MineBucks, the levels of Melee, Ranged, Magic and Hunting, your inventory, and what your next prestige unlocks
+- **Home** shows your name with its colors, your rank badge and your clan tag, your prestige, rank, gems, shards and MineBucks, the levels of Melee, Ranged, Magic and Hunting, your inventory, and what your next prestige unlocks
 - **Guide** with a search and links to the official wiki
 - **Hotkeys:** one press of a key or a side mouse button sends one command, or opens one page
 - **Crafting:** all 178 recipes of the wiki, down to the last material and where to get it. What you carry counts by itself
-- **Update Message** in chat and in the main menu when there is a new version
+- **Update Message** in chat, at the top of your screen and in the main menu when there is a new version
 - **Eight colors** for the whole menu
 - **Menu Key Hints** tell you which key opens Exiled, after an update, in the main menu and in the Escape menu
 
 ## Fair and Private
 
-- **It doesn't play for you.** No macros, autoclickers, automation, X-ray or player tracking.
+- **It doesn't play for you.** No macros, autoclickers, automation, X-ray or tracking of other players.
 - **It doesn't send your data anywhere.** No telemetry, no ads and no accounts. Your settings stay on your computer.
 
 ## Is It Safe?
 
 - **It never asks for your password or login,** and has no code that reads your login token.
-- **It isn't a hacked client.** It shows information and does nothing in the game for you. A hotkey sends one command when you press it, and nothing is repeated.
-- **It goes online for two things.** It asks GitHub whether there is a new version, once per game start when the main menu opens. And it asks MineBounds for your ping, every 15 seconds while the main menu is open, like the game's own server list does. It sends nothing about you or your game. Both see your IP address, like any website or server. It never downloads or installs anything, and you can switch both off in Settings.
+- **It isn't a hacked client.** It shows information and does nothing in the game for you. A hotkey or a chat button sends one command when you press it, and nothing is repeated.
+- **It goes online for two things.** It asks GitHub whether there is a new version, when the main menu opens and then every 15 minutes. And it asks MineBounds for your ping, every 15 seconds while the main menu is open, like the game's own server list does. It sends nothing about you or your game. Both see your IP address, like any website or server. It never downloads or installs anything, and you can switch both off in Settings.
 - **It joins the server only when you press the button,** once, and never again by itself.
-- **It doesn't look for other players.** The Combat Timer notices only your own hits, and whether it was a player. Nothing says who it was, or whether somebody is near.
+- **It shows no player outside your own guild.** Guild Members is off at first, and shows only members near you whom your game shows anyway. The Combat Timer notices only your own hits, and whether it was a player. Nothing says who it was, or whether somebody is near.
 - **It saves only its own settings, plans, maps and counts,** on your computer, in `config/exiled`.
 
 **Download it only from [Exiled | Unofficial Exiles Companion on CurseForge](https://www.curseforge.com/minecraft/mc-mods/exiled-by-naregg).** A copy from Discord, a video or another site may have been changed.
@@ -135,11 +139,11 @@ Times and XP with a "~" are estimates.
 <details>
 <summary><b>Check that your file is the real one</b></summary>
 
-The SHA-256 of `exiled-1.3.7.jar` is:
+The SHA-256 of `exiled-1.4.1.jar` is:
 
-`13e180f4d035eaf490b6293d963d7e83d401db51d66f65aaa074fc7828fa1c55`
+`e90c03e616f04cdefbe83cf56d20dd629f9d50b6c6fab2f7b2ffedb0e787dc09`
 
-On Windows, run `certutil -hashfile exiled-1.3.7.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.3.7.jar`. If the result is different, it isn't the original 1.3.7.
+On Windows, run `certutil -hashfile exiled-1.4.1.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.4.1.jar`. If the result is different, it isn't the original 1.4.1.
 
 </details>
 

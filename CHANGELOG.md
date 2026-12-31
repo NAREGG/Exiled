@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.4.1
+
+For Minecraft 26.4.1. Your settings and plans stay when you update.
+
+- **Guild Members:** the Mini Map and the full map show the faces and names of members of your own guild who are near you. Nobody else is ever shown. Switch it on under In Game, Mini Map, then open /guild and click through all pages of Members once
+- **Home** shows your name the way the server does, with your nickname and its colors, the badge of your rank and the clan tag of your guild. Open /profile and /guild once
+- **Chat Buttons** below your open chat: choose Public or Guild with one click, hide the ads of other players, or hide public chat. Switch them on under In Game
+- **Update banner:** when a new version is out, you see it at the top of your screen while you play, for 10 seconds. Open your chat and click it to get to CurseForge
+- **New versions are noticed sooner,** because Exiled looks every 15 minutes and not only when you start the game
+- **Main menu:** the ping sign on the join button is a bit smaller
+
 ## 1.3.7
 
 For Minecraft 26.4.1. Your settings and plans stay when you update.

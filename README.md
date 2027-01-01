@@ -16,7 +16,7 @@
 
 Press **Right Shift** and your next prestige, pickaxe, armor or boss fight is one click away. Switch on a panel, and it fills itself in while you play.
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2578/861/panels-png.png" width="100%" alt="Panels for rank progress, a Relic Hunt, mutations, an arrow, the map, combat levels and the Stock Market"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2582/195/panels-png.png" width="100%" alt="Panels for a mining session, Turbo, an arrow, the map, the Stock Market and a Relic Hunt"></p>
 
 ## Install
 
@@ -46,9 +46,9 @@ You like the normal menu more? Click the crystal at the top right to switch, and
 
 ## Exiles Items Book
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2574/142/items-png.png" width="100%" alt="The Exiles Items Book beside the inventory, and the page of one item"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2582/196/items-png.png" width="100%" alt="The Exiles Items Book beside the inventory with the blocks of Mine F, and the page of Cobalt"></p>
 
-- **Press E,** and all 912 items of the official wiki are beside your inventory, from cores and moulds to fruits, bombs, pets and trading cards. The book with the crystal opens and closes it
+- **Press E,** and all 912 items of the official wiki and 41 blocks are beside your inventory, from cores and moulds to fruits, bombs, pets and trading cards. Search for "Mine F" to see what is in that mine. The book with the crystal opens and closes it
 - **Search for an item or a mob.** Point at an item for the short version, or click it for everything: where to get it, how likely, what it is made of, and what it does or is for
 - **Click a location,** and it is pinned on your map. Pin Arrow leads the way
 - **Pin up to five items** to your screen and see what you have and still need. What you carry counts by itself
@@ -79,13 +79,13 @@ There is also an **Upgrade Planner**, a **Mutation Planner**, **Shimmer Crystals
 
 ## Panels
 
-Everything is off at first, and made only for MineBounds Exiles. **Move and Resize** puts each panel where you like it, and **Auto Hide,** the small eye beside a switch, shows a panel only while you need it.
+Everything is off at first, and made only for MineBounds Exiles. **Move and Resize** puts each panel where you like it, and you pull a corner to make it larger or smaller. **Auto Hide,** the small eye beside a switch, shows a panel only while you need it.
 
 | Panel | What it shows | What it needs from you |
 |---|---|---|
 | Mini Map | The world around you, places from the wiki, your pins and all collectibles, with a check on those you claimed. **M** opens the full map | |
 | Guild Members | The faces and names of members of your own guild who are near you, on both maps. Nobody else is ever shown. Its switch is on the page of Mini Map | Open `/guild` and click through all pages of Members once |
-| Mining Session | Blocks, time and blocks per hour | |
+| Mining Session | Blocks, XP, gems and shards, in all and per hour. Pick the ones you want | |
 | Rank Progress | XP to your next rank while you mine, and about when you get there | `/xpinfo` for the exact XP |
 | Turbo | How full it is, and about how long until it is full or ends | |
 | Enchant Procs | What goes off most often | Enchant Feed on in `/toggle` |
@@ -100,8 +100,8 @@ Everything is off at first, and made only for MineBounds Exiles. **Move and Resi
 | Gemologist | The crystal he wants, his price and the time left | Walk up to his scrolls once |
 | Relic Hunt | When the next hunt starts, and during one its mine, the relics left and the time left | Walk up to Silas once. For the relics left, join the hunt |
 | Rock Timers | When a Gem Rock or Shard Rock you passed is back, where it is and how far away | Walk past one |
-| Stock Market | What pays the most, and how that compares with its average | Visit a price board |
-| Combat Session | The XP you get in Melee, Ranged, Magic and Hunting, and how much that is per hour | |
+| Stock Market | The blocks you mine, what each pays now, and how that compares with its average | Sell some blocks, or walk up to a price board |
+| Combat Session | The XP you get in Melee, Ranged, Magic and Hunting, and how much that is per hour. With your records and last 50 sessions | |
 | Combat Progress | Your levels in Melee, Ranged, Magic and Hunting, a bar for each, the XP left and about when the next one comes. Pick the ones you want | |
 | Combat Timer | The 15 seconds after a player hits you in the Deadlands, or you hit one | |
 | Deadlands | The gems a death there costs you, when the mines refill, and how long you are protected after you enter | |
@@ -110,7 +110,7 @@ Everything is off at first, and made only for MineBounds Exiles. **Move and Resi
 
 Times and XP with a "~" are estimates.
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2578/866/pvp-png.png" width="100%" alt="The panels Combat Progress, Combat Timer, Deadlands and Way Out, and the Logout Reminder"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2583/10/pvp-png.png" width="100%" alt="The panels Combat Progress, Combat Session, Combat Timer, Deadlands and Way Out, and the Logout Reminder"></p>
 
 **Logout Reminder,** in the same group Combat, shows a small window when you press Disconnect where players can attack you. It says what logging out there costs, and then you choose Quit or Back to Game.
 
@@ -122,7 +122,7 @@ Times and XP with a "~" are estimates.
 
 <table>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2578/863/home-png.png" alt="Home"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2582/198/home-png.png" alt="Home"></td>
 <td width="50%"><img src="https://media.forgecdn.net/attachments/2578/865/in-game-png.png" alt="In Game"></td>
 </tr>
 </table>
@@ -155,11 +155,11 @@ Times and XP with a "~" are estimates.
 <details>
 <summary><b>Check that your file is the real one</b></summary>
 
-The SHA-256 of `exiled-1.5.2.jar` is:
+The SHA-256 of `exiled-1.5.4.jar` is:
 
-`a6a77f1328ec283f10bc607f42e4d2b1871d13eb55f940b1868a61f4061f1bed`
+`734ceeb755bfe1946b69e6f8bbfb9e3b2ac47c1a481b1b33e99aa7155bb85ec5`
 
-On Windows, run `certutil -hashfile exiled-1.5.2.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.5.2.jar`. If the result is different, it isn't the original 1.5.2.
+On Windows, run `certutil -hashfile exiled-1.5.4.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.5.4.jar`. If the result is different, it isn't the original 1.5.4.
 
 </details>
 

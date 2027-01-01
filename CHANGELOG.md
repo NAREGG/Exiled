@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.5.4
+
+For Minecraft 26.4.1. Your settings and plans stay when you update.
+
+- **Mining Session** shows your XP, gems and shards: the total of your session, and how much that is per hour. Pick the ones you want on its page. XP is on at first
+- **Combat Session** has the same look, with the total of each skill. Its page shows your records and your last 50 sessions now
+- **Combat Progress** has thicker bars, clearer text and more room between the skills
+- **Stock Market** shows the blocks you mine, with their pictures. You don't need to walk up to a price board anymore: selling tells it the prices, and so does `/stonks`, if your rank has it
+- **Blocks in the Exiles Items Book:** 41 of them, with their worth, the mines that have them and how common they are there. Click a mine to pin it on your map, or search for "Mine F" to see what is in it
+- **Pull your panels:** in Move and Resize, pull a corner to make a panel larger or smaller. Stock Market, Enchant Procs, Mutation Quest and Rock Timers can also be pulled longer, to show more
+- **Move and Resize shows each panel as large as it is in the game.** Panels go up to 120% now, and high ones up to 100%. One that is already larger stays as it is until you make it smaller
+- **One book in your inventory:** the Exiles Items Book takes the place of the green recipe book. Crafting tables keep theirs
+- **Combat Session and Combat Progress** each have their own page, and their own choice of skills
+- **The banner about a new version** comes each time you join, until you update
+- **Panels wait for the loading screen.** With Vulkan, drawing them behind it could make a graphics card reset while you joined
+
+Shoutout to **`@voidddragon`** on Discord, who reported the graphics card crash and tested file after file until we found it. Thank you!
+
 ## 1.5.2
 
 For Minecraft 26.4.1. Your settings and plans stay when you update.

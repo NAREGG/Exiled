@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.5.0
+
+For Minecraft 26.4.1. Your settings and plans stay when you update.
+
+- **Exiles Items Book:** press E, and every weapon, armor, potion and material is beside your inventory. Search for an item or a mob. Point at one or click it to see where to get it, what it is made of and what it is for
+- **Every way to get it:** which mobs drop an item, how likely, their level and camps, or the price and who sells it
+- **Click a place to go there:** every location on an item's page can be pinned on your map with one click, and Pin Arrow leads the way
+- **Pinned Items:** pin up to five items to your screen and see what you still need. It takes the place of Crafting, and what you had picked there is your first pin
+- **Showing Acquirable:** the small lock shows only the items that fit your levels and prestige. The button next to it unpins everything
+- **Heights on the map:** places on the full map show their Y now too
+- **Combat Levels** shows your Combat Level beside its title, and MAX for a level of 200
+- **Panels stay where you put them,** also when you switch them off and on again
+- **Chat Buttons** remember what you chose, also after a restart
+- **Exiled Main Menu** is one switch now, with the mouse effects in it
+- **Ready for the server's update of 31 December:** mutating an enchantment no longer takes your shards, and Mossbills have their new camps
+- **Hotkeys:** if one of yours opened Crafting, pick another page for it
+
 ## 1.4.2
 
 For Minecraft 26.4.1. Your settings and plans stay when you update.

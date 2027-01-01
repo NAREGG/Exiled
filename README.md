@@ -1,4 +1,4 @@
-<p align="center"><img src="https://media.forgecdn.net/attachments/2561/776/banner-png.png" width="100%" alt="Exiled, an unofficial mod for MineBounds Exiles"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2574/145/banner-png.png" width="100%" alt="Exiled, an unofficial mod for MineBounds Exiles"></p>
 
 <h3 align="center">Spend less time in open tabs and more time in the mine.</h3>
 
@@ -7,6 +7,7 @@
 <a href="#install">Install</a> &nbsp;·&nbsp;
 <a href="#main-menu">Main Menu</a> &nbsp;·&nbsp;
 <a href="#panels">Panels</a> &nbsp;·&nbsp;
+<a href="#exiles-items-book">Items Book</a> &nbsp;·&nbsp;
 <a href="#planners">Planners</a> &nbsp;·&nbsp;
 <a href="https://github.com/NAREGG/Exiled/issues">Report a Bug</a>
 </p>
@@ -15,7 +16,7 @@
 
 Press **Right Shift** and your next prestige, pickaxe, armor or boss fight is one click away. Switch on a panel, and it fills itself in while you play.
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2550/426/panels-png.png" width="100%" alt="Panels for rank progress, a Relic Hunt, mutations, an arrow, the map, crafting and the Stock Market"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2574/144/panels-png.png" width="100%" alt="Panels for rank progress, a Relic Hunt, mutations, an arrow, the map, combat levels and the Stock Market"></p>
 
 ## Install
 
@@ -41,22 +42,33 @@ Press **Right Shift** and your next prestige, pickaxe, armor or boss fight is on
 - **Your color:** pick one of eight at the top right
 - **New versions** show up at the top right too
 
-You like the normal menu more? Click the crystal at the top right to switch, and again to come back. The ping and the mouse effects have their own switches in Settings, under Features.
+You like the normal menu more? Click the crystal at the top right to switch, and again to come back. The ping has its own switch in Settings, under Features.
+
+## Exiles Items Book
+
+<p align="center"><img src="https://media.forgecdn.net/attachments/2574/142/items-png.png" width="100%" alt="The Exiles Items Book beside the inventory, and the page of one item"></p>
+
+- **Press E,** and every weapon, armor, potion and material is beside your inventory. The book with the crystal opens and closes it
+- **Search for an item or a mob.** Point at an item for the short version, or click it for everything: where to get it, how likely, what it is made of and what it is for
+- **Click a location,** and it is pinned on your map. Pin Arrow leads the way
+- **Pin up to five items** to your screen and see what you have and still need. What you carry counts by itself
+- **The small lock** shows only what fits your levels and prestige
+
+<p align="center"><img src="https://media.forgecdn.net/attachments/2574/143/go-there-png.png" width="100%" alt="A location of an item, pinned on the full map, with Pin Arrow"></p>
 
 ## Planners
 
 <table>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2547/23/weight-png.png" alt="Weight Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2574/152/weight-png.png" alt="Weight Planner"></td>
 <td width="50%"><img src="https://media.forgecdn.net/attachments/2547/24/prestige-png.png" alt="Prestige Planner"></td>
 </tr>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2561/781/gear-png.png" alt="Gear Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2561/780/fight-png.png" alt="Fight Helper"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2574/151/gear-png.png" alt="Gear Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2574/150/fight-png.png" alt="Fight Helper"></td>
 </tr>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2547/27/pets-png.png" alt="Pet Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2561/782/crafting-png.png" alt="Crafting"></td>
+<td colspan="2" align="center"><img src="https://media.forgecdn.net/attachments/2547/27/pets-png.png" width="50%" alt="Pet Planner"></td>
 </tr>
 </table>
 
@@ -81,7 +93,7 @@ Everything is off at first, and made only for MineBounds Exiles. **Move and Resi
 | Echo Arrow | Points to the awake island and counts down to the next shift. Its switch is on the page of Echo Mine | Be in the mine |
 | Pin Arrow | Points to your pin on the full map, with the name and icon of the place. Its switch is on the page of Mini Map | Set a pin |
 | Elder Mines | When each of the six opens and closes, the next one on top. Pick the ones you want | |
-| Crafting | What you still need for the item you picked | Pick one of 180 recipes |
+| Pinned Items | What you have and still need for up to five items | Press E and pin one in the Exiles Items Book |
 | Gemologist | The crystal he wants, his price and the time left | Walk up to his scrolls once |
 | Relic Hunt | When the next hunt starts, and during one its mine, the relics left and the time left | Walk up to Silas once. For the relics left, join the hunt |
 | Rock Timers | When a Gem Rock or Shard Rock you passed is back, where it is and how far away | Walk past one |
@@ -94,11 +106,11 @@ Everything is off at first, and made only for MineBounds Exiles. **Move and Resi
 
 Times and XP with a "~" are estimates.
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2561/779/pvp-png.png" width="100%" alt="The PvP panels Combat Levels, Combat Timer, Deadlands and Way Out, and the Logout Reminder"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2574/149/pvp-png.png" width="100%" alt="The PvP panels Combat Levels, Combat Timer, Deadlands and Way Out, and the Logout Reminder"></p>
 
 **Logout Reminder,** in the same group PvP, shows a small window when you press Disconnect where players can attack you. It says what logging out there costs, and then you choose Quit or Back to Game.
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2560/653/guild-and-chat-png.png" width="100%" alt="Guild Members on the page of Mini Map, the chat buttons, and Home with a name and a clan tag"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2574/147/guild-and-chat-png.png" width="100%" alt="Guild Members on the page of Mini Map, the chat buttons, and the card on Home"></p>
 
 ## And More
 
@@ -106,8 +118,8 @@ Times and XP with a "~" are estimates.
 
 <table>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2561/777/home-png.png" alt="Home"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2561/778/in-game-png.png" alt="In Game"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2574/146/home-png.png" alt="Home"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2574/148/in-game-png.png" alt="In Game"></td>
 </tr>
 </table>
 
@@ -116,7 +128,6 @@ Times and XP with a "~" are estimates.
 - **Home** shows your name with its colors, your rank badge and your clan tag, your prestige, rank, gems, shards and MineBucks, the levels of Melee, Ranged, Magic and Hunting, your inventory, and what your next prestige unlocks
 - **Guide** with a search and links to the official wiki
 - **Hotkeys:** one press of a key or a side mouse button sends one command, or opens one page
-- **Crafting:** all 180 recipes of the wiki, down to the last material and where to get it. What you carry counts by itself
 - **Update Message** in chat, at the top of your screen and in the main menu when there is a new version
 - **Eight colors** for the whole menu
 - **Menu Key Hints** tell you which key opens Exiled, after an update, in the main menu and in the Escape menu
@@ -140,11 +151,11 @@ Times and XP with a "~" are estimates.
 <details>
 <summary><b>Check that your file is the real one</b></summary>
 
-The SHA-256 of `exiled-1.4.2.jar` is:
+The SHA-256 of `exiled-1.5.0.jar` is:
 
-`0609c777440621d03f9849b9262b2ed2c7810505bb96807cd8f8d2d42264af07`
+`98471a591135b7b7cdd7bec4432d26a565a7ec096fb63fab5e4892545944a275`
 
-On Windows, run `certutil -hashfile exiled-1.4.2.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.4.2.jar`. If the result is different, it isn't the original 1.4.2.
+On Windows, run `certutil -hashfile exiled-1.5.0.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.5.0.jar`. If the result is different, it isn't the original 1.5.0.
 
 </details>
 

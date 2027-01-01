@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.5.2
+
+For Minecraft 26.4.1. Your settings and plans stay when you update.
+
+- **Exiles Items Book has every item now:** all 912 from the official wiki, 509 more than before. Cores, moulds, food, fruits, arrows, flakes, bombs, traps, pets, treasure maps, relics, trading cards, outfits and more. Each new one says what it does, where and how to get it, the price or chance, and where there is a location, you can pin it
+- **More mobs in the book,** such as Chicken, Cod, Bee and Ent, and every mob has all of its drops
+- **Pickaxe Guide:** a new page in Tools. Pick what you want more of, such as shards, Turbo, XP, treasure maps or explosions, and see which enchantments help, with numbers for level 1, 50 and 100. Starting Out shows what to buy first. Everything comes from the official wiki
+- **Combat Session:** a new panel like Mining Session, for fights. It shows the XP you get in Melee, Ranged, Magic and Hunting, and how much that is per hour
+- **Combat Progress** is the new name of Combat Levels. It now also says about when your next level comes
+- **Auto Hide** for both: the small eye lets them show only while you fight or hunt
+- **In Game is tidier:** PvP is now called Combat and comes right after Mining. Fight Helper is in it too, and Checklist is under Basics
+- **Panels make room:** if a new panel finds no free place, those you never moved go closer together. One that you placed yourself stays where it is
+- **Hotkeys** can open Pickaxe Guide too
+
 ## 1.5.0
 
 For Minecraft 26.4.1. Your settings and plans stay when you update.

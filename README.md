@@ -1,4 +1,4 @@
-<p align="center"><img src="https://media.forgecdn.net/attachments/2574/145/banner-png.png" width="100%" alt="Exiled, an unofficial mod for MineBounds Exiles"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2578/862/banner-png.png" width="100%" alt="Exiled, an unofficial mod for MineBounds Exiles"></p>
 
 <h3 align="center">Spend less time in open tabs and more time in the mine.</h3>
 
@@ -16,7 +16,7 @@
 
 Press **Right Shift** and your next prestige, pickaxe, armor or boss fight is one click away. Switch on a panel, and it fills itself in while you play.
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2574/144/panels-png.png" width="100%" alt="Panels for rank progress, a Relic Hunt, mutations, an arrow, the map, combat levels and the Stock Market"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2578/861/panels-png.png" width="100%" alt="Panels for rank progress, a Relic Hunt, mutations, an arrow, the map, combat levels and the Stock Market"></p>
 
 ## Install
 
@@ -48,8 +48,8 @@ You like the normal menu more? Click the crystal at the top right to switch, and
 
 <p align="center"><img src="https://media.forgecdn.net/attachments/2574/142/items-png.png" width="100%" alt="The Exiles Items Book beside the inventory, and the page of one item"></p>
 
-- **Press E,** and every weapon, armor, potion and material is beside your inventory. The book with the crystal opens and closes it
-- **Search for an item or a mob.** Point at an item for the short version, or click it for everything: where to get it, how likely, what it is made of and what it is for
+- **Press E,** and all 912 items of the official wiki are beside your inventory, from cores and moulds to fruits, bombs, pets and trading cards. The book with the crystal opens and closes it
+- **Search for an item or a mob.** Point at an item for the short version, or click it for everything: where to get it, how likely, what it is made of, and what it does or is for
 - **Click a location,** and it is pinned on your map. Pin Arrow leads the way
 - **Pin up to five items** to your screen and see what you have and still need. What you carry counts by itself
 - **The small lock** shows only what fits your levels and prestige
@@ -60,17 +60,20 @@ You like the normal menu more? Click the crystal at the top right to switch, and
 
 <table>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2574/152/weight-png.png" alt="Weight Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2578/869/weight-png.png" alt="Weight Planner"></td>
 <td width="50%"><img src="https://media.forgecdn.net/attachments/2547/24/prestige-png.png" alt="Prestige Planner"></td>
 </tr>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2574/151/gear-png.png" alt="Gear Planner"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2574/150/fight-png.png" alt="Fight Helper"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2578/868/gear-png.png" alt="Gear Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2578/867/fight-png.png" alt="Fight Helper"></td>
 </tr>
 <tr>
-<td colspan="2" align="center"><img src="https://media.forgecdn.net/attachments/2547/27/pets-png.png" width="50%" alt="Pet Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2547/27/pets-png.png" alt="Pet Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2578/860/guide-png.png" alt="Pickaxe Guide"></td>
 </tr>
 </table>
+
+**Pickaxe Guide** shows which enchantments help with what you want more of, such as shards, Turbo, XP or explosions, with numbers for level 1, 50 and 100.
 
 There is also an **Upgrade Planner**, a **Mutation Planner**, **Shimmer Crystals** and a **Resource Estimator**. The numbers come from the [official wiki](https://minebounds.com/wiki).
 
@@ -98,7 +101,8 @@ Everything is off at first, and made only for MineBounds Exiles. **Move and Resi
 | Relic Hunt | When the next hunt starts, and during one its mine, the relics left and the time left | Walk up to Silas once. For the relics left, join the hunt |
 | Rock Timers | When a Gem Rock or Shard Rock you passed is back, where it is and how far away | Walk past one |
 | Stock Market | What pays the most, and how that compares with its average | Visit a price board |
-| Combat Levels | Your levels in Melee, Ranged, Magic and Hunting, a bar for each and the XP left. Pick the ones you want | |
+| Combat Session | The XP you get in Melee, Ranged, Magic and Hunting, and how much that is per hour | |
+| Combat Progress | Your levels in Melee, Ranged, Magic and Hunting, a bar for each, the XP left and about when the next one comes. Pick the ones you want | |
 | Combat Timer | The 15 seconds after a player hits you in the Deadlands, or you hit one | |
 | Deadlands | The gems a death there costs you, when the mines refill, and how long you are protected after you enter | |
 | Way Out | The closest obelisk, the closest Travelling Banker and the gate | Be near the Deadlands |
@@ -106,11 +110,11 @@ Everything is off at first, and made only for MineBounds Exiles. **Move and Resi
 
 Times and XP with a "~" are estimates.
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2574/149/pvp-png.png" width="100%" alt="The PvP panels Combat Levels, Combat Timer, Deadlands and Way Out, and the Logout Reminder"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2578/866/pvp-png.png" width="100%" alt="The panels Combat Progress, Combat Timer, Deadlands and Way Out, and the Logout Reminder"></p>
 
-**Logout Reminder,** in the same group PvP, shows a small window when you press Disconnect where players can attack you. It says what logging out there costs, and then you choose Quit or Back to Game.
+**Logout Reminder,** in the same group Combat, shows a small window when you press Disconnect where players can attack you. It says what logging out there costs, and then you choose Quit or Back to Game.
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2574/147/guild-and-chat-png.png" width="100%" alt="Guild Members on the page of Mini Map, the chat buttons, and the card on Home"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2578/864/guild-and-chat-png.png" width="100%" alt="Guild Members on the page of Mini Map, the chat buttons, and the card on Home"></p>
 
 ## And More
 
@@ -118,8 +122,8 @@ Times and XP with a "~" are estimates.
 
 <table>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2574/146/home-png.png" alt="Home"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2574/148/in-game-png.png" alt="In Game"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2578/863/home-png.png" alt="Home"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2578/865/in-game-png.png" alt="In Game"></td>
 </tr>
 </table>
 
@@ -151,11 +155,11 @@ Times and XP with a "~" are estimates.
 <details>
 <summary><b>Check that your file is the real one</b></summary>
 
-The SHA-256 of `exiled-1.5.0.jar` is:
+The SHA-256 of `exiled-1.5.2.jar` is:
 
-`98471a591135b7b7cdd7bec4432d26a565a7ec096fb63fab5e4892545944a275`
+`a6a77f1328ec283f10bc607f42e4d2b1871d13eb55f940b1868a61f4061f1bed`
 
-On Windows, run `certutil -hashfile exiled-1.5.0.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.5.0.jar`. If the result is different, it isn't the original 1.5.0.
+On Windows, run `certutil -hashfile exiled-1.5.2.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.5.2.jar`. If the result is different, it isn't the original 1.5.2.
 
 </details>
 
@@ -174,7 +178,7 @@ MineBounds staff allow Exiled if it follows the server's rules about mods. They 
 
 ## License and Credits
 
-Copyright © 2026 **NAREGG**. This covers every version of Exiled. Exiled is free to download and use, and you may show it in videos and streams. Selling it, uploading it anywhere else, publishing changed versions or using its code, pictures, name or logo needs written permission. The [license](LICENSE) has the details, also for 1.0.5. See also [fakes and copies](NAME-AND-LOGO.md), [credits](SOURCES.md) and [notice](NOTICE).
+Copyright © 2026-2027 **NAREGG**. This covers every version of Exiled. Exiled is free to download and use, and you may show it in videos and streams. Selling it, uploading it anywhere else, publishing changed versions or using its code, pictures, name or logo needs written permission. The [license](LICENSE) has the details, also for 1.0.5. See also [fakes and copies](NAME-AND-LOGO.md), [credits](SOURCES.md) and [notice](NOTICE).
 
 **If someone asks you to pay for Exiled, it's a scam.** [Report it here](https://github.com/NAREGG/Exiled/issues).
 

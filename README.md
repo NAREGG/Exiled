@@ -16,7 +16,7 @@
 
 Press **Right Shift** and your next prestige, pickaxe, armor or boss fight is one click away. Switch on a panel, and it fills itself in while you play.
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2582/195/panels-png.png" width="100%" alt="Panels for a mining session, Turbo, an arrow, the map, the Stock Market and a Relic Hunt"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2587/710/panels-png.png" width="100%" alt="Panels for a mining session, Turbo, an arrow, the map, the Stock Market and a Relic Hunt"></p>
 
 ## Install
 
@@ -60,7 +60,7 @@ You like the normal menu more? Click the crystal at the top right to switch, and
 
 <table>
 <tr>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2578/869/weight-png.png" alt="Weight Planner"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2587/712/weight-png.png" alt="Weight Planner"></td>
 <td width="50%"><img src="https://media.forgecdn.net/attachments/2547/24/prestige-png.png" alt="Prestige Planner"></td>
 </tr>
 <tr>
@@ -79,11 +79,11 @@ There is also an **Upgrade Planner**, a **Mutation Planner**, **Shimmer Crystals
 
 ## Panels
 
-Everything is off at first, and made only for MineBounds Exiles. **Move and Resize** puts each panel where you like it, and you pull a corner to make it larger or smaller. **Auto Hide,** the small eye beside a switch, shows a panel only while you need it.
+Everything is off at first, and made only for MineBounds Exiles. **Move and Resize** puts each panel where you like it, and you pull a corner to make it larger or smaller. **Auto Hide,** the small eye beside a switch, shows a panel only while you need it. **Hide in Menus** hides all of them while your inventory or another menu is open.
 
 | Panel | What it shows | What it needs from you |
 |---|---|---|
-| Mini Map | The world around you, places from the wiki, your pins and all collectibles, with a check on those you claimed. **M** opens the full map | |
+| Mini Map | The world around you, places from the wiki, your pins and all collectibles, with a check on those you claimed. It can turn with you. **M** opens the full map | |
 | Guild Members | The faces and names of members of your own guild who are near you, on both maps. Nobody else is ever shown. Its switch is on the page of Mini Map | Open `/guild` and click through all pages of Members once |
 | Mining Session | Blocks, XP, gems and shards, in all and per hour. Pick the ones you want | |
 | Rank Progress | XP to your next rank while you mine, and about when you get there | `/xpinfo` for the exact XP |
@@ -103,14 +103,16 @@ Everything is off at first, and made only for MineBounds Exiles. **Move and Resi
 | Stock Market | The blocks you mine, what each pays now, and how that compares with its average | Sell some blocks, or walk up to a price board |
 | Combat Session | The XP you get in Melee, Ranged, Magic and Hunting, and how much that is per hour. With your records and last 50 sessions | |
 | Combat Progress | Your levels in Melee, Ranged, Magic and Hunting, a bar for each, the XP left and about when the next one comes. Pick the ones you want | |
-| Combat Timer | The 15 seconds after a player hits you in the Deadlands, or you hit one | |
-| Deadlands | The gems a death there costs you, when the mines refill, and how long you are protected after you enter | |
+| Combat Timer | The 15 seconds after a player hits you in the Deadlands, or you hit one, and the 10 seconds without warps after any other damage there | |
+| Deadlands | What a death there costs you, whether a mine has Cobalt and when it moves, and how long you are protected after you enter. Sell Bonus and Bounty have their own switches | For Cobalt, run up to a mine |
 | Way Out | The closest obelisk, the closest Travelling Banker and the gate | Be near the Deadlands |
 | Checklist, Fight Helper | What you picked yourself | |
 
 Times and XP with a "~" are estimates.
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2583/10/pvp-png.png" width="100%" alt="The panels Combat Progress, Combat Session, Combat Timer, Deadlands and Way Out, and the Logout Reminder"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2587/708/cobalt-png.png" width="100%" alt="The Deadlands panel with and without Cobalt, the full map, Mini Map and Pin Arrow"></p>
+
+<p align="center"><img src="https://media.forgecdn.net/attachments/2587/709/pvp-png.png" width="100%" alt="The panels Combat Progress, Combat Session, Combat Timer, Deadlands and Way Out, and the Logout Reminder"></p>
 
 **Logout Reminder,** in the same group Combat, shows a small window when you press Disconnect where players can attack you. It says what logging out there costs, and then you choose Quit or Back to Game.
 
@@ -118,12 +120,12 @@ Times and XP with a "~" are estimates.
 
 ## And More
 
-<p align="center"><img src="https://media.forgecdn.net/attachments/2547/20/map-png.png" width="70%" alt="The full map of the whole world"></p>
+<p align="center"><img src="https://media.forgecdn.net/attachments/2587/711/map-png.png" width="70%" alt="The full map of the whole world"></p>
 
 <table>
 <tr>
 <td width="50%"><img src="https://media.forgecdn.net/attachments/2582/198/home-png.png" alt="Home"></td>
-<td width="50%"><img src="https://media.forgecdn.net/attachments/2578/865/in-game-png.png" alt="In Game"></td>
+<td width="50%"><img src="https://media.forgecdn.net/attachments/2587/713/in-game-png.png" alt="In Game"></td>
 </tr>
 </table>
 
@@ -155,11 +157,11 @@ Times and XP with a "~" are estimates.
 <details>
 <summary><b>Check that your file is the real one</b></summary>
 
-The SHA-256 of `exiled-1.5.4.jar` is:
+The SHA-256 of `exiled-1.5.5.jar` is:
 
-`734ceeb755bfe1946b69e6f8bbfb9e3b2ac47c1a481b1b33e99aa7155bb85ec5`
+`953a4752068fa90e50c14a45d9cf2aa7aa90280f7dae90055777dddacff11fc9`
 
-On Windows, run `certutil -hashfile exiled-1.5.4.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.5.4.jar`. If the result is different, it isn't the original 1.5.4.
+On Windows, run `certutil -hashfile exiled-1.5.5.jar SHA256`. On a Mac, run `shasum -a 256 exiled-1.5.5.jar`. If the result is different, it isn't the original 1.5.5.
 
 </details>
 

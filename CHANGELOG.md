@@ -1,5 +1,28 @@
 # Changelog
 
+## 1.5.5
+
+For Minecraft 26.4.1. Your settings and plans stay when you update.
+
+- **Cobalt in the Deadlands:** run up to a mine, and the Deadlands panel says whether it has Cobalt now and how long until it moves. Both maps mark the mine with Cobalt in blue. The full map and Pin Arrow also say "Moves In:" with the time there, and "Reset In:" at mines you checked without it. After each reset you go and look again
+- **The Mini Map can turn with you,** so that what is ahead of you is at the top. Switch on "Map Turns With You" on its page. It also moves smoothly while you walk now
+- **Deadlands has its own page,** with switches for Cobalt, Sell Bonus and Bounty. The panel also says that a death costs your blocks and items, not only gems
+- **Combat Timer counts falls and mobs too:** after any damage in the Deadlands you can't warp for 10 seconds, and it shows how long
+- **The map search shows every place it finds,** in a list you can scroll
+- **Places on your maps keep their colors** in every menu color, and only your pins have the color of your menu. Warnings and other colors with a meaning never look like a menu color anymore
+- **Weight Planner names the enchants** on your pickaxe, beside their icons
+- **Your panels hide in menus:** they are gone while your inventory, a chest or another menu is open, and come back when you close it. They stay while you chat, and the Exiles Items Book stays beside your inventory. "Hide in Menus" on the In Game page switches it off
+- **Options of a panel show only while it is on,** so you never switch on something that does nothing. While it is off, a gray text says what else you get
+- **Four more Travelling Bankers** in the Deadlands are on the maps and count for Way Out
+
+**Fixed**
+
+- Gems and shards per hour were far too high right after a sale
+- Logout Reminder could ask outside of the Deadlands after a death or a teleport
+- Stock Market's time counts from your last sale or price board now
+- Rivers in the Deadlands are teal on the maps, as in the game, and the full map has clean edges
+- In Move and Resize, long names no longer run into the text beside them
+
 ## 1.5.4
 
 For Minecraft 26.4.1. Your settings and plans stay when you update.
